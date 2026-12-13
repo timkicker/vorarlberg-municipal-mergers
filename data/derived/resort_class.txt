@@ -3,6 +3,7 @@ municipalities today: A 16, B 13, C 67; over 100,000 overnight stays: 24
 
 Partition | units | predecessor falls (municipalities, population) | rises | same | from A to B/C (municipalities, population) | share of population with a change among former A/B | units > 100,000 overnight stays (municipalities in them today > 100,000)
 Threshold 2000 | 23 | 6, 5,731 | 10, 11,007 | 52, 109,372 | 1, 1,256 | 34% | 10 (17)
+Threshold 3000 | 25 | 5, 2,982 | 12, 12,021 | 60, 136,766 | 1, 1,256 | 21% | 10 (19)
 Threshold 3500 | 24 | 4, 1,726 | 15, 15,217 | 61, 147,902 | 0, 0 | 27% | 9 (19)
 Threshold 5000 | 17 | 10, 6,156 | 18, 40,902 | 58, 146,523 | 6, 4,430 | 27% | 7 (20)
 official planning region | 13 | 9, 5,087 | 10, 13,630 | 71, 224,641 | 3, 1,827 | 48% | 10 (19)
@@ -20,6 +21,16 @@ Changes per unit (municipality, class before > after):
   Threshold 2000 | 32 per inhabitant | Sibratsgfäll B>C
   Threshold 2000 | 3 per inhabitant | Dünserberg B>C
   Threshold 2000 | 11 per inhabitant | Laterns B>C
+  Threshold 3000 | 41 per inhabitant | Lorüns C>B, St. Anton im Montafon C>B
+  Threshold 3000 | 132 per inhabitant | Blons C>A, Raggal B>A, St. Gerold C>A, Sonntag B>A, Thüringerberg C>A
+  Threshold 3000 | 102 per inhabitant | Bürs C>A
+  Threshold 3000 | 248 per inhabitant | Dalaas B>A, Innerbraz C>A
+  Threshold 3000 | 122 per inhabitant | Silbertal B>A
+  Threshold 3000 | 76 per inhabitant | Bizau C>B, Mellau A>B
+  Threshold 3000 | 13 per inhabitant | Eichenberg B>C
+  Threshold 3000 | 32 per inhabitant | Sibratsgfäll B>C
+  Threshold 3000 | 1 per inhabitant | Dünserberg B>C
+  Threshold 3000 | 11 per inhabitant | Laterns B>C
   Threshold 3500 | 41 per inhabitant | Lorüns C>B, St. Anton im Montafon C>B
   Threshold 3500 | 132 per inhabitant | Blons C>A, Raggal B>A, St. Gerold C>A, Sonntag B>A, Thüringerberg C>A
   Threshold 3500 | 102 per inhabitant | Bürs C>A

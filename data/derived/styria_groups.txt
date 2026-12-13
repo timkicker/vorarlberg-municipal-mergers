@@ -83,3 +83,7 @@ D. Run-up, periods 2010-11, 2012-14, 2016-19, gap against 2010-11
  debt per inhabitant, EUR
   Styrian control: run-up +42.867 [-19.451, +105.436] EUR; after +67.360 [-76.070, +218.919] EUR
   combined control group, year x size tercile: run-up +33.923 [-16.849, +85.906] EUR; after +63.769 [-48.214, +175.854] EUR
+
+E. Net spending of group 8 per inhabitant, EUR, weighted by inhabitants 2014, wild bootstrap over political districts
+  Styrian control: +28.0  95 % [+19.1, +36.9], districts 12
+  combined control group, year x size tercile: +25.8  95 % [+15.2, +36.7], districts 79

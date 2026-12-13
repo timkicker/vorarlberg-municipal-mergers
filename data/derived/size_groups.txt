@@ -1,0 +1,27 @@
+Net spending per inhabitant against population by task group, Vorarlberg 2024 (size_groups.py)
+96 municipalities; net = operating payments minus operating receipts; slope of log per inhabitant on log population
+bootstrap 2000 draws over municipalities, seed 7919, 95 % interval, Holm over 16 lines
+
+Line | net (or gross) m | median per inhabitant | n positive | slope | 95 % | Holm p | Spearman | reading
+  0 representation and administration | 176.0 | 444 | 96 | -0.16 | [-0.23, -0.10] | 0.000 | -0.55 | cheaper with size
+  1 public order and safety | 20.3 | 44 | 92 | -0.19 | [-0.35, -0.07] | 0.009 | -0.37 | cheaper with size
+  2 education, childcare, sport, science | 151.6 | 314 | 96 | +0.11 | [+0.06, +0.17] | 0.000 | +0.42 | dearer with size
+  3 art, culture and worship | 34.1 | 59 | 95 | +0.06 | [-0.02, +0.14] | 0.714 | +0.09 | no clear link
+  4 social welfare and housing | 155.6 | 331 | 96 | +0.04 | [-0.01, +0.08] | 0.714 | +0.28 | no clear link
+  5 health | 124.2 | 291 | 96 | -0.01 | [-0.06, +0.03] | 1.000 | -0.05 | no clear link
+  6 roads, water ways and transport | 55.6 | 151 | 95 | -0.16 | [-0.25, -0.05] | 0.016 | -0.18 | cheaper with size
+  7 economic development | 39.9 | 49 | 95 | -0.48 | [-0.78, -0.23] | 0.000 | -0.34 | cheaper with size
+  8 services without fee-funded ones | 52.2 | 67 | 81 | +0.00 | [-0.28, +0.29] | 1.000 | +0.08 | no clear link
+  85 fee-funded services [gross] | 153.4 | 362 | 96 | -0.18 | [-0.29, -0.09] | 0.000 | -0.37 | cheaper with size
+  compulsory schools (21) | 58.7 | 164 | 96 | -0.07 | [-0.12, -0.01] | 0.077 | -0.17 | no clear link
+  childcare (24) | 51.8 | 87 | 93 | +0.34 | [+0.17, +0.54] | 0.000 | +0.45 | dearer with size
+  building yard (617) [gross] | 41.2 | 101 | 87 | +0.15 | [-0.13, +0.45] | 1.000 | +0.01 | no clear link
+  water supply (850) [gross] | 27.3 | 81 | 89 | -0.29 | [-0.44, -0.16] | 0.000 | -0.37 | cheaper with size
+  sewage (851) [gross] | 56.6 | 129 | 96 | -0.20 | [-0.32, -0.09] | 0.000 | -0.35 | cheaper with size
+  waste (852) [gross] | 36.1 | 82 | 96 | -0.04 | [-0.12, +0.03] | 1.000 | -0.11 | no clear link
+
+  9 finance | -857.5 | net receipts, no slope
+
+[gross]: operating payments without receipts, because fees or internal charges cover these costs.
+Slope -0.3 means a municipality ten times larger spends about half as much per inhabitant (10^-0.3);
+this is a cross-section of today's municipalities, not the effect of a merger.

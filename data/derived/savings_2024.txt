@@ -1,11 +1,22 @@
 Savings per partition, prices 2024: elected bodies (O) plus the rest of core administration (V) (savings_2024.py)
-municipalities with a file 2024: 88; payments MVAG 32 and 34 of these municipalities 1,687 m, scaled up to 96 by population 1,827 m
-V upper bound: 3.4% of the rest of core administration of the predecessors, lower bound 0
+municipalities with a file 2024: 96; payments MVAG 32 and 34 of these municipalities 1,866 m, scaled up to 96 by population 1,866 m
+V upper bound: 3.2% of the rest of core administration of the predecessors, lower bound 0
 
-Partition | units | O m (smaller to larger fit) | V covered m (units) | V scaled up m | E24 m | E24 in % of spending | cost curve, factor 0.57 / 0.16, prices 2016-19
-Threshold 2000 | 23 | 3.33 to 4.44 | 1.05 (18) | 1.35 | 3.33 to 5.79 | 0.18% to 0.32% | 3.24 / 0.89
-Threshold 3500 | 24 | 4.68 to 5.52 | 1.37 (18) | 1.79 | 4.68 to 7.31 | 0.26% to 0.40% | 3.73 / 1.03
-Threshold 5000 | 17 | 6.80 to 6.80 | 1.34 (12) | 2.20 | 6.80 to 9.01 | 0.37% to 0.49% | 4.12 / 1.14
-official planning region | 13 | 7.59 to 8.60 | 1.35 (7) | 2.83 | 7.59 to 11.43 | 0.42% to 0.63% | 3.83 / 1.06
-official region | 7 | 8.68 to 13.10 | 0.50 (3) | 4.03 | 8.68 to 17.13 | 0.48% to 0.94% | -3.28 / -0.90
-official district | 4 | 9.07 to 13.57 | 0.88 (1) | 3.90 | 9.07 to 17.47 | 0.50% to 0.96% | -1.09 / -0.30
+Partition | units | O m (bootstrap range) | V covered m (units) | V scaled up m | E24 m | E24 in % of spending | cost curve, factor 0.57 / 0.16, prices 2016-19 | E24 m with O from one straight line in logs
+Threshold 2000 | 23 | 2.93 to 3.68 | 1.35 (23) | 1.35 | 2.93 to 5.03 | 0.16% to 0.27% | 3.24 / 0.89 | 3.33 to 4.67
+Threshold 3000 | 25 | 3.39 to 4.40 | 1.61 (25) | 1.61 | 3.39 to 6.01 | 0.18% to 0.32% | 3.57 / 0.98 | 4.15 to 5.76
+Threshold 3500 | 24 | 3.69 to 4.79 | 1.73 (24) | 1.73 | 3.69 to 6.52 | 0.20% to 0.35% | 3.73 / 1.03 | 4.68 to 6.41
+Threshold 5000 | 17 | 4.98 to 6.15 | 2.04 (17) | 2.04 | 4.98 to 8.19 | 0.27% to 0.44% | 4.12 / 1.14 | 6.79 to 8.83
+official planning region | 13 | 5.89 to 7.51 | 2.61 (13) | 2.61 | 5.89 to 10.12 | 0.32% to 0.54% | 3.83 / 1.06 | 8.60 to 11.21
+official region | 7 | 9.12 to 11.97 | 4.07 (7) | 4.07 | 9.12 to 16.04 | 0.49% to 0.86% | -3.28 / -0.90 | 13.12 to 17.19
+official district | 4 | 8.99 to 12.15 | 4.16 (4) | 4.16 | 8.99 to 16.31 | 0.48% to 0.87% | -1.09 / -0.30 | 13.58 to 17.74
+
+Variant: only the 88 municipalities with an offenerhaushalt.at file, spending scaled up to 96 by population
+Partition | O m (bootstrap range) | V scaled up m | E24 m | E24 in % of spending
+Threshold 2000 | 2.84 to 3.63 | 1.25 | 2.84 to 4.87 | 0.16% to 0.27%
+Threshold 3000 | 3.25 to 4.30 | 1.53 | 3.25 to 5.83 | 0.18% to 0.32%
+Threshold 3500 | 3.54 to 4.67 | 1.65 | 3.54 to 6.32 | 0.19% to 0.35%
+Threshold 5000 | 4.78 to 6.01 | 2.03 | 4.78 to 8.05 | 0.26% to 0.44%
+official planning region | 5.76 to 7.38 | 2.60 | 5.76 to 9.99 | 0.32% to 0.55%
+official region | 8.89 to 11.84 | 3.71 | 8.89 to 15.56 | 0.49% to 0.85%
+official district | 8.75 to 12.03 | 3.59 | 8.75 to 15.62 | 0.48% to 0.86%

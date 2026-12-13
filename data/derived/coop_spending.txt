@@ -1,0 +1,396 @@
+Spending through other municipalities and unions, Vorarlberg 2024 (coop_spending.py)
+88 municipalities with an account-level file; base: payments MVAG 32 and 34 of the same files, 1,686.8 m
+narrow: accounts 752, 772 outside sub-section 000; wide: plus accounts 755, 775 whose text names a union
+left out: mayors' pension fund in sub-section 000, 2.0 m
+
+narrow 12.8 m = 0.8% of payments; wide 27.6 m = 1.6%; with charges 52.8 m = 3.1%
+
+Task group | narrow m | wide m | with charges m
+  0 representation and administration | 2.8 | 2.8 | 5.7
+  1 public order and safety | 0.6 | 0.6 | 0.6
+  2 education, childcare, sport | 2.8 | 2.8 | 12.4
+  3 art and culture | 0.1 | 0.1 | 1.9
+  4 social welfare and housing | 0.5 | 0.5 | 0.6
+  5 health | 0.2 | 0.2 | 0.4
+  6 roads and transport | 4.1 | 4.2 | 11.5
+  7 economic development | 0.0 | 0.0 | 0.1
+  8 services | 1.7 | 16.4 | 19.7
+  9 finance | 0.0 | 0.0 | 0.0
+
+Size class | municipalities | median share narrow | wide | with charges | median EUR per inhabitant with charges
+  0 to 1,000 | 30 | 0.7% | 1.8% | 4.5% | 212
+  1,001 to 2,000 | 16 | 1.6% | 2.0% | 4.6% | 168
+  2,001 to 5,000 | 26 | 1.2% | 2.3% | 5.7% | 242
+  5,001 to 10,000 | 7 | 0.0% | 0.6% | 2.1% | 84
+  10,001 and more | 9 | 0.1% | 1.8% | 1.8% | 69
+
+Account texts in the wide part (755, 775), m:
+  Transfers an Unternehmen / Abwasserverband Betriebskostenanteile | 1.79
+  Betriebskostenanteil am Abwasserverband | 1.52
+  Betriebskostenersätze an den Abwasserverband | 1.27
+  Betriebskostenanteile Abwasserverband Region Hohenems | 0.78
+  Laufende Transferzahlungen an Unternehmen (Betriebskostenanteile Wasserverband) | 0.77
+  Kostenersatz an den Verband - Betriebskostenanteile | 0.69
+  Betriebskostenanteile an Wasserverband Hofsteig (ARA) | 0.62
+  Betriebskostenanteile Wasserverband Hofsteig | 0.58
+  Tilgungsanteile Wasserverband Hofsteig | 0.54
+  Tilgungsanteile am Abwasserverband | 0.48
+  Betriebskostenanteil Abwasserverband | 0.37
+  Betriebskostenanteile Abwasserverband Montafon | 0.30
+  Betriebskostenanteil an Abwasserverband | 0.29
+  Investitionsanteile an Wasserverband Hofsteig (ARA) | 0.27
+  Transfers an Unternehmen (ohne Finanzunternehmen) und andere (Betriebskostenanteil an Abwasserverband) | 0.25
+  Betriebskostenanteile an den Abwasserverband | 0.24
+  Betriebskostenanteile Abwasserverband | 0.23
+  Betriebskostenanteil an Abwasserverband Montafon | 0.22
+  Betriebskostenanteile Trinkwasserverband Rheintal | 0.22
+  Tilgungsanteile an Wasserverband Hofsteig (ARA) | 0.20
+  Kapitaltransferzahlungen an Unternehmungen (Tilgungsanteile Wasserverband) | 0.20
+  Tilgungsanteile Abwasserverband | 0.17
+  Betriebskostenanteile an Abwasserverband | 0.16
+  Abgangsdeckungsbeiträge Wasserverband Ill-Walgau | 0.15
+  Tilgungsanteile an Abwasserverband Montafon | 0.15
+  Schuldzinsen an den Abwasserverband | 0.13
+  Kapitaltransfers an Unternehmen (Investitionsanteile Wasserverband) | 0.13
+  Betriebskosten Abwasserverband | 0.13
+  Tilgungsanteile Abwasserverband Region Hohenems | 0.12
+  Betriebskosten an Abwasserverband Montafon (ARA Montafon) | 0.12
+  Betriebskostenanteile an  den Abwasserverband | 0.11
+  Transfers an Abwasserverband - Tilgungszuschüsse | 0.10
+  Betriebskostenzuschüsse Abwasserverband Region Bludenz | 0.09
+  Tilgungsanteile Trinkwasserverband Rheintal | 0.09
+  Investitionsanteile Wasserverband Hofsteig | 0.09
+  Kostenersatz an den Verband - Tilgungsanteile | 0.09
+  Transfers an Unternehmen / Abwasserverband Tilgungsanteile | 0.08
+  Beitrag/Gemeindeverband Abfallwirtsch./Umweltschutz | 0.08
+  Betriebskostenanteile an den Wasserverband | 0.08
+  Tilgungsbeiträge an Abwasserverband Montafon | 0.08
+  Tilgungsanteile an Abwasserverband ARA Fontanella-Sonntag | 0.06
+  Tilgungsanteile Abwasserverband Region Bludenz | 0.06
+  Kapitaltransfers an Unternehmen - Tilgungsanteile an Abwassrverband | 0.05
+  Transfers an Trinkwasserverband BW | 0.05
+  Investitionsanteile an den Wasserverband Bregenzerwald | 0.05
+  Investitionsanteile Trinkwasserverband Bregenzerwald | 0.05
+  Investitionsbeitrag an Trinkwasserverband Bregenzerwald | 0.05
+  Kapitaltransfers an Wasserverband Bregenzerwald | 0.05
+  Investionsanteile an den Trinkwasserverband | 0.05
+  Transfers an den Trinkwasserverband Bregenzerwald -Erschließung Hohlstein | 0.05
+  Investitionsanteile Wasserverband | 0.05
+  Betriebskosten Wasserverband Rheintal | 0.04
+  Betriebskostenanteil Abwasserverband Sonntag/Pumpwerk Garsella | 0.03
+  Transfers an Unternehmen (ohne Finanzunternehmen) und andere (Tilgungsant. Abwasserverband) | 0.03
+  Investitionsanteile Abwasserverband | 0.03
+  Investitionskostenanteile Abwasserverband | 0.03
+  Tilgungsanteile an den Abwasserverband | 0.03
+  Wasserverband Bregenzerach Unterlauf | 0.03
+  Investitionsanteile an den Abwasserverband | 0.02
+  Kapitaltransferzahlungen an Unternehmungen (Wasserverband Untere Bregenzerach) | 0.01
+  Rücklage Kanalkataster an Abwasserverband | 0.01
+  Tilgungsanteile Wasserverband Rheintal | 0.01
+  Kostenersatz an den Verband - Investitionsanteile | 0.00
+  Transfers an Unternehmen (ohne Finanzunternehmen) und andere (Tourismusverband Bodensee-Alpenrhein) | 0.00
+  Investitionsanteil am Abwasserverband | 0.00
+  Investitionszuschüsse Abwasserverband Region Bludenz | 0.00
+  Transfers an Abwasserverband - Investitionszuschüsse | 0.00
+  Kapitaltransfers für Investitionen an den Abwasserverband Montafon | 0.00
+  Kapitaltransfers an Abwasserverband Montafon | 0.00
+  außerordentliche Betriebskostenanteile Trinkwasserverband Rheintal | 0.00
+  Investitionskostenbeiträge Abwasserverband Region Hohenems | 0.00
+  Betriebskosten Wasserverband Mittlerer Walgau | 0.00
+  Tilgungsbeiträge Wasserverband Mittlerer Walgau | 0.00
+  Transfers an Unternehmen / VGV (Umw. Verband) | 0.00
+  Betriebskostenanteile an Wasserverband | 0.00
+  Kapitaltransfers an  Unternehmen (ohne Finanzunternehmen) und andere (Invest.Anteil Abwasserverband) | 0.00
+
+Account texts taken from 720, m:
+  Schulerhaltungsbeiträge an andere Gemeinden | 3.53
+  Lfd.Transfers Gem.Verb. | 2.69
+  Beitrag an Gemeindeverb. für den ÖPNV | 2.23
+  Beiträge an Gemeindeverbände für den öffentlichen Personennahverkehr | 0.92
+  Ersätze an Gemeinden | 0.84
+  Ersatz an Gemeindeverband ÖPNV | 0.69
+  Beiträge an Gemeindeverbände für den öffentl. Personennahverkehr | 0.69
+  Kostenersatz an den Standesamtsverband | 0.69
+  Kostenbeiträge (Kostenersätze) für Leistungen (Gemeindeverband Personennahverkehr Oberes Rheintal) | 0.61
+  Schulerh.Beiträge und Zinsenanteile an Gemeindeverbände | 0.60
+  Musikschule, Beitrag an Gemeinden | 0.52
+  Kostenbeiträge (Kostenersätze) für Leistungen (Schulerhaltungsbeiträge) | 0.49
+  Kostenersatz an den Gemeindeverband ÖPNV | 0.41
+  Beiträge an Gemeindeverbände für den öffentlichen Personenverkehr | 0.40
+  Schulerhaltungsbeiträge an Gemeindeverbände | 0.39
+  Schulerhalterbeiträge an Gemeindeverbände | 0.38
+  Beiträge an Gemeinden für Musikschulen | 0.33
+  Beitrag an Gemeindeverbände | 0.31
+  Standesamtsverband | 0.31
+  Beiträge an Gemeindeverbände für den öffentl.Personennahverkehr | 0.30
+  Schulerhaltungsbeiträge | 0.26
+  Kostenersatz an andere Gemeinden | 0.26
+  Kostenersatz an den Verband | 0.25
+  Kostenersatz an Standesamtsverband | 0.23
+  Kostenbeiträge (Kostenersätze) für Leistungen (Schulerhaltungsbeiträge HS-Verband Sulz-Röthis) | 0.22
+  Beiträge an Gemeindeverbände f.d. öffentlichen Personennahverkehr (Landbus) | 0.21
+  Beitrag an Gemeinden u.Verbände | 0.21
+  Schulerhaltungsbeitrag Betriebskosten | 0.21
+  Kostenbeiträge (Kostenersätze) für Leistungen (Schulerhaltungsbeiträge an Gemeindeverbände) | 0.20
+  Ersätze an Gemeindeverbände | 0.17
+  Schulerhaltungsbeiträge an MG Rankweil | 0.16
+  Beitrag an Gemeinden für Musikschulen | 0.15
+  Beitrag Gde-Verband Öff. Personenverkehr ÖPNV | 0.15
+  Beitrag Schulerhalterverband | 0.14
+  Kostenersatz an den Staatsbürgerschaftsverband | 0.13
+  Beitrag an den Gemeindeverband "IT amKumma" | 0.12
+  Schulerhaltungsbeiträge Betriebsaufwand | 0.12
+  Beitrag an Gem.Verband für den öffentl. Personalverkehr | 0.11
+  Kostenbeiträge zum Betriebsaufwand / Wasserverband Ehbach-Nafla-Mühlbach | 0.10
+  Kostenersatz Gemeindeverband IT amKumma | 0.10
+  Schulerhaltungsbeiträge an Hauptschulen | 0.10
+  Schulerhaltungsbeiträge an Gemeinden | 0.10
+  Staatsbürgerschaftsverband | 0.09
+  Schulerhaltungsbeiträge HS Egg | 0.09
+  Kostenersätze an Gemeinden | 0.09
+  Schulerhaltungsbeiträge zum Betriebsaufwand | 0.09
+  Beiträge an Gemeindeverbände für den Personennahverkehr | 0.09
+  Schulerhaltungsbeiträge zum Betriebsaufwand des Verbandes | 0.09
+  Schulerhaltungsbeiträge an Gde. Verbände | 0.08
+  Schulerhaltungsbeiträge an Gemeinden (Hauptschulen) | 0.08
+  Schulerh.Beitr. an andere Gemeinden | 0.08
+  Beiträge an den Gemeinde- verband ÖPNV GWT Sonntag | 0.08
+  Beitr. an Gemeinden f. Musikschulen | 0.08
+  Schulerhaltungsbeiträge Hauptschulen | 0.08
+  Abgangsdeckung Musikschulverband Vorderland | 0.08
+  Schulerhaltungsbeiträge an den Verband | 0.07
+  Beitrag an den Umweltverband | 0.07
+  Schulerhaltungsbeitrag an andere Gemeinden | 0.07
+  Schulerhaltungsbeiträge (Betriebsaufwand) an andere Gemeinden | 0.07
+  Schulerhaltungsbeiträge an and. Gemeinden / MS | 0.07
+  Schulerhaltungsbeitr. an andr. Gem. | 0.07
+  Schulerhaltungsbeiträge an andere Gemeinden (Betriebsaufwand) | 0.07
+  Ersätze an Gemeinden und Verbände | 0.07
+  Beiträge an Gemeindeverbände für den ÖPNV | 0.06
+  Kostenbeiträge (Kostenersätze) für Leistungen (Schulerhaltungsbeiträge an andere Gemeinden) | 0.06
+  Ersätze an Gemeinden und Gemeindeverbände | 0.06
+  Schulerhaltungsbeiträge an andere Gemeinden, Betriebskostenbeitrag | 0.06
+  Schulerhalterbeitrag an Gemeindeverbände | 0.06
+  Schulerhalterbeiträge an andere Gemeinden | 0.05
+  Schulerhaltungsbeiträge Haupschulverband Großes Walsertal | 0.05
+  Ersätze An Gemeinde- Verbände | 0.05
+  Schulerhaltungsbeiträge  von anderen Gemeinden | 0.05
+  Schulerhaltungsbeiträge Mittelschule Klostertal u. sonstige | 0.05
+  Beitrag Abfallwirtschaftsverband | 0.05
+  Betriebskosten - Hauptschul- verband Blons | 0.04
+  Beiträge an Gemeinden Musikschule Schruns | 0.04
+  Transfer an Gemeinden - Schulerhaltungsbeiträge (Betriebsaufwand) | 0.04
+  Schulerhaltungsbeiträge (Betriebsaufwand) SPZ - Region Kummenberg | 0.04
+  Kostenersätze Gemeindeverband Kinderbetreuung Jagdberg | 0.04
+  Bautechnische Leistungen durch andere Gemeinden | 0.04
+  Beitrag Wasserverband Ill-Walgau | 0.03
+  SPZ/ASO Schulerhalterverband - Betriebsaufwand | 0.03
+  Beiträge an Gemeindeverbände | 0.03
+  Beitrag Gemeindeverband | 0.03
+  Beitrag an Gemeinden für anteilige Erhaltungskosten | 0.03
+  Kostenersatz an Gemeinden für Arzt und Hebamme | 0.03
+  Kostenersatz an den Standesamts- und Staatsbürgerschaftsverband | 0.03
+  Kostenersätze an Gemeinden Musikschule | 0.03
+  Kostenanteil Feuerwehr Gantschier an Gemeinde Schruns | 0.03
+  Kostenbeitrag an Standesamtsverband | 0.03
+  Kostenersatz an Gemeindeverbände Regionalplanungsgemeinschaft (ÖPNV) | 0.03
+  Kostenbeiträge (Kostenersätze) für Leistungen (Standesamtsverband) | 0.03
+  Kostenersätze an andere Gemeinden | 0.02
+  Ersätze an Gemeinden u. Gemeindeverbände (Finanzverwaltung) | 0.02
+  Kostenersatz an den Standesamtsverband Götzis | 0.02
+  Kostenbeiträge (Kostenersätze) für Leistungen (Schulerhaltungsbeiträge-Betriebsaufw.) | 0.02
+  Kostenbeitrag an Gemeindeverband für gemeindeübergr. KIBE | 0.02
+  Schulerhaltsungsbeiträge an andere Gemeinden | 0.02
+  Beitrag an den Gemeindeverband für Abfallwirtschaft | 0.02
+  Schulerhaltungsbeitrag an Mittelschulen | 0.02
+  Schulerhaltungsbeiträge an HS-Satteins | 0.02
+  Beitrag an den Gemeindeverband "Personalverwaltung amKumma" | 0.02
+  Gemeindeverband Personalverwaltung amKumma | 0.02
+  Beitrag an Umweltverband | 0.02
+  Beitrag Gemeindeverband Jagdberg | 0.02
+  Schulerhaltungsbeiträge Investitionsaufwand | 0.02
+  Kostenersatz Gemeindeverband Personalverwaltung amKumma | 0.02
+  Schulerhaltungsbeiträge Betriebskosten an andere Gemeinden | 0.02
+  Beiträge an d. Gde.Verband f. Abfallwirtschaft | 0.02
+  Kostenersatz an den Gemeindeverband Anrufsammeltaxi | 0.02
+  Wasserverband Bregenzerach  Unterlauf | 0.02
+  Beiträge an Gemeindeverbände Bibliothek Stand Montafon | 0.02
+  Ersätze an Gemeinden u.Verbände | 0.02
+  Kostenrsätze an andere Gemeinden | 0.02
+  Schulerhaltungsbeiträge an andere Gemeinden, Investitionsbeiträge | 0.02
+  Schulerhalterbeitrag Bezau an PTS-Verband | 0.02
+  Ersätze an Gemeinden für Arzt | 0.02
+  Kostenersatz an Gemeinden | 0.02
+  Betriebskostenbeitrag an Gemeindeinformatik GmbH | 0.02
+  Kostenbeiträge Wasserrverband Schwarzach-Rickenbach | 0.01
+  Ersätze an Gemeinden für ärztliche Versorgung | 0.01
+  Ersätze an Gemeinden für Gemeindeärzte | 0.01
+  Kostenersatz an den Staatsbürgerschaftsverband Götzis | 0.01
+  Kostenersatz an den Standes amtsverband | 0.01
+  Beitrag Gde. Verband Abfallwirtschaft | 0.01
+  Schulerhaltungsbeitrag an die HS Lingenau und andere | 0.01
+  Kostenbeiträge (Kostenersätze) für Leistungen (Standesamts- u.Staatsbürgerschaftsverband) | 0.01
+  Wasserbezugsgeühren von anderen Gemeinden | 0.01
+  Beiträge an Gemeindeverb. für ÖPNV | 0.01
+  Schulerhaltungsbeitrage an Gemeindeverbände | 0.01
+  Schulerhaltungsbeiträge an andere Gemeinden (Mittelschulen) | 0.01
+  Kostenbeiträge (Kostenersätze) für Leistungen (Standesamts- u. Staatsbürgerschaftsverband) | 0.01
+  Schulerhaltungsbeiträge an MS-Thüringen | 0.01
+  Gemeindeverbd. Arzthaus Gwt. (Betrieb, Arzt, Zinsen) | 0.01
+  Schulerhaltungsbeiträge an and. Gemeinden u. Gde.Verbände | 0.01
+  Heimhilfe an andere Gemeinden | 0.01
+  Beitrag an Gde.verband für Abfallw. u. Umweltschutz | 0.01
+  Schulerhaltungsbeiträge Musikhauptschule Thüringen | 0.01
+  Schulerhaltungsbeiträge Musikmittelschule Lingenau | 0.01
+  Kostenbeiträge (Kostenersätze) für Leistungen an Standesamts- und Staatsbürgerschaftsverband | 0.01
+  Kostenbeiträge (Kostenersätze) für Leistungen - Ersätze an Gemeinden | 0.01
+  Beitrag an den Gemeindeverband für die Einheitsbewertung | 0.01
+  Beiträge an Gemeindeverbände - Betriebskostenanteile | 0.01
+  Kostenersatz an den Staatsbürger schaftsverband | 0.01
+  Kostenbeiträge an Gemeinden | 0.01
+  Kostenersatz an StA-Verband | 0.01
+  Kostenbeitrag an den Standesamtsverband | 0.01
+  Beitrag an den Gemeindeverband für Abfallwirtschaft und Umwelt. | 0.01
+  Beitrag an den Gemeindeverband für Abfallwirtschaft und Umweltschutz | 0.01
+  Kostenbeitrag an Gemeindeverbände | 0.01
+  Kostenbeitrag an Gemeinden für Arzt und Hebamme | 0.01
+  Beitrag an Gemeinden | 0.01
+  Schulerhaltungsbeiträge an Gemeinden (Sonderschulen) | 0.01
+  Verbandsumlage Umweltverband | 0.01
+  Schulerhaltungsbeiträge an and. Gdn. | 0.01
+  Schulerhaltungsbeiträge an Poly Bludenz | 0.01
+  Beiträge an den Umweltverband | 0.01
+  Gemeindeverband Arzth. Betriebsaufw. | 0.01
+  Beitrag Gemeindeverband Altstoffentsorgung, Umweltschutz | 0.01
+  Schulerhaltungsbeiträge Mittelschule Hittisau | 0.01
+  Beitrag a. d. Gemeindeverband f. Abfallwirtschaft | 0.01
+  Ersätze an Gemeindeärzte für Bereitschaftsdieste | 0.01
+  Schulerhaltungsbeiträge an Gemeinden (Poly) | 0.01
+  Kostenbeiträge (Kostenersätze) für Leistungen (Verbandsbeitrag GAV) | 0.01
+  Ersätze an andere Gemeinden | 0.01
+  Schulerhaltungsbeitrag an and. Gemeinden / Polyt. | 0.01
+  Schulerhaltungsbeiträge ASO Kummenberg | 0.01
+  Verbandsumlage an den Umweltverband | 0.01
+  Beiträge an den Gemeindeverband für Abfallwirtschaft und Umweltschutz | 0.01
+  Kosteners. a.d. Standesamtsverband | 0.01
+  Kostenbeiträge (Kostenersätze) für Leistungen (Ersätze an Gemeinden für Arzt) | 0.01
+  Schulerhaltungsbeiträge an Gemeindeverband (Investitionsaufw.) | 0.01
+  Schulerhaltungsbeitrag Polytechn. Lehrgang | 0.01
+  Kostenbeiträge (Kostenersätze) für Leistungen (Staatsbürgerschaftsverband) | 0.01
+  Beiträge an den Vorarlberger Gemeindeverband | 0.01
+  Personalverrechnung Dornbirn; Leistungen v. anderen Gemeinden | 0.01
+  Kostenersatz an Gemeinde Schruns | 0.01
+  Kostenersätze für Leistungen Standesamtsverband | 0.01
+  Ersätze an Gemeinde für den Arzt | 0.01
+  Kostenbeiträge (Kostenersätze) für Leistungen Standesamtsverband | 0.01
+  Kostenersatz an den Staatsbürgsch.-Verband | 0.01
+  Verwaltungskostenbeitrag Vorarlberger Umweltverband | 0.00
+  Ersätze an Gemeinde Dalaas für Heimatmuseum | 0.00
+  Beitrag an Gemeindeverband f. Abfallwirtschaft | 0.00
+  Beitrag an Gemeindeverband für Abfallwirtschaft+Umweltschutz | 0.00
+  Kostenbeiträge (Kostenersätze) für Leistungen (Gemeindeverband für Abfallwirtschaft und Umweltschutz) | 0.00
+  Standesamts/Staatsbürgerschafts verband | 0.00
+  Schulerhaltungsbeiträge an Gemeindeverband (Betriebsaufwand) | 0.00
+  Kostenersätze an Gemeinden für Arzt | 0.00
+  Gmde. Verbandsumlage | 0.00
+  Kostenersatz an den Schulerhaltungsverband (Poly) | 0.00
+  Schulerhaltungsbeiträge an andere Gemeinden (HPSZ) | 0.00
+  Ersätze an Gemeinden für Arzt und Hebamme | 0.00
+  Schulerhaltungsbeiträge an andere Gemeinden (Poly) | 0.00
+  Beitrag f. Gemeindeverband für Abfallwirtschaft | 0.00
+  Kostenbeiträge an andere Gemeinden | 0.00
+  Schulerhalterbeiträge an Gemeinden | 0.00
+  Kostenersätze für Leistungen Staatsbürgerschaftsverband | 0.00
+  Beitrag an den Standesamtsverband Bezau | 0.00
+  Schulerhaltungsbeiträge an Privatschulen | 0.00
+  Beiträge an Gemeindeverband GEM-GIS | 0.00
+  Schulerhaltungsbeiträge Poly | 0.00
+  Beiträge an Verbände Gem.Verband - Einheitsbewertung | 0.00
+  Beitrag an den Gemeindeverband f. Abfallwirtschaft | 0.00
+  Schulerhaltungsbeiträge an Sonderschulen | 0.00
+  Kostenersatz an den Staatsbürgersch.Verband | 0.00
+  Kostenersatz an die Gemeinden/Gemeindeverbände | 0.00
+  Beiträge an andere Gemeinden | 0.00
+  Schulerhaltungsbeiträge Hauptschule Nüzides | 0.00
+  Schulerhaltungsbeiträge Sporthauptschule Nenzing | 0.00
+  Kostenersatz Staatsbürgerschaftsverband | 0.00
+  Beiträge an den Gemeindeverband für die Einheitsbewertung | 0.00
+  Schulerhaltungsbeiträge an andere Gemeinden, Investitionsbeitrag | 0.00
+  Schulerhaltungsbeitrag an Polytechnische Schule | 0.00
+  Kostenbeitrag an Standesamts- und Staatsbürgerschaftsverband | 0.00
+  Ersätze an Gemeinden für Arzt u. Hebamme | 0.00
+  Beitrag  Gemeindeverband für Abfallwirtschaft | 0.00
+  Ersätzen an Gemeinden für Ärzte | 0.00
+  Kostenersatz an Stb-Verband | 0.00
+  Erhaltungsbeiträge an andere Gemeinden | 0.00
+  Schulerhaltungsbeiträge Mittelschule Au | 0.00
+  Gemeindeverband für Abfallwirtschaft Jahresabrechnung | 0.00
+  Ersätze an Gemeinden u. Gemeindeverbände (Lohnverwaltung) | 0.00
+  Beitrag Gemeindeverband Abfallwirt. und Umwelt | 0.00
+  Beitrag an Gemeindeverband für Abfallwirtschaft | 0.00
+  Beitrag/Kostenersätze an Gemeinden und Gemeindeverbände | 0.00
+  Kostenersatz an den Gemeindeverband f. Abfallwirtschaft | 0.00
+  Kostenersätze an Gemeinden für Tierarzt | 0.00
+  Kostenersätze an Gemeindeverbände | 0.00
+  Schulerhaltungsbeiträge an Gemeinden (Investitionsaufwand) | 0.00
+  Schulerhaltungsbeiträge an andere Gemeinde | 0.00
+  Schulerhaltungsbeiträge an Gemeinde Langenegg | 0.00
+  Beitrag Umweltverband | 0.00
+  Entgelte für sonstige Leistungen (Standesamts- und Staatsbürgerschaftsverband) | 0.00
+  Beitr. a.d. Gem.Verb. f. Abfall- wirtschaft u. U-Schutz | 0.00
+  Beitrag an Gemeindeverband (Einheitsbewertung), FV Montafon | 0.00
+  Beiträge an den Staatsbürgerschaftsverband | 0.00
+  Umweltverband Verbandsumlage | 0.00
+  Beitrag Gemeindeverband für Abfallwirtschaft | 0.00
+  Schulerhaltungsbeitrag an Poly Thüringen | 0.00
+  Verwaltungsbeitrag Abfall/Umwelt - Gem.-Verband | 0.00
+  Ersätze an Gemeinden für Gemeindearzt | 0.00
+  Beitrag an den Gde.verband für Einheitsbewertung | 0.00
+  Kostenbeiträge (Kostenersätze) für Leistungen (Gemeindeverband Abfallwirtschaft) | 0.00
+  Beitrag an den Gemeindeverband für Abfallwirtschaft u. UWS. | 0.00
+  Kostenbeiträge (Kostenersätze) für Leistungen (an den Abfall-Gemeindeverband) | 0.00
+  Kostenersatz an Gemeindeverbände | 0.00
+  Kostenbeiträge (Kostenersätze) für Leistungen (Gde.Verband f. Abfallwirtschaft) | 0.00
+  Beiträge an Gemeindeverband für Abfallwirtschaft und Umweltschutz | 0.00
+  Kostenbeiträge an andere Gemeinden (Schulerhaltungsbeiträge) | 0.00
+  Beitrag Staatsbürgerschaftsverband Bezau | 0.00
+  Beitrag an den Gemeindeverband | 0.00
+  Beitrag an Abfallverband | 0.00
+  Schulerhaltungsbeiträge an and. Gemeinden | 0.00
+  Beitrag an den Gemeindeverband für Einheitsbewertung | 0.00
+  Schulerhaltungsbeitrag Investitionskosten | 0.00
+  Beitrag Verband für Abfallwirtschaft | 0.00
+  Beiträge an den Gemeindeverband für Abfallwirtschaft | 0.00
+  Ersätze an Umweltverband | 0.00
+  Beitrag an andere Gemeinden | 0.00
+  Verwaltungskostenbeitrag an den Umweltverband | 0.00
+  Schulerhaltungsbeiträge allg. Schultypen (Inst. St. Josef) | 0.00
+  Beitrag an den Gemeindeverband bzw. Gemeinden | 0.00
+  Kostenbeiträge (Kostenersätze) für Leistungen (Gemeindeverband für Abfallwirtschaft) | 0.00
+  Schülerbetreuung anderer Gemeinden | 0.00
+  Transfer an Gemeinden - Schulerhalter (Betriebsaufwand) | 0.00
+  Kostenersatz an Staatsbürgerschaftsverband | 0.00
+  Schulerhaltungsbeiträge berufsbildender Untericht | 0.00
+  Kostenersatz an den Gemeindeverband | 0.00
+  Kosten für Schülerbetreuung durch andere Gemeinden | 0.00
+  Schulerhaltungsbeitr. an andere Gemeinden | 0.00
+  Kostenersätze an Abfallverband | 0.00
+  Kostenbeiträge (Kostenersätze) für Leistungen (Gde.Verband f.d. Einheitsbewertung) | 0.00
+  Beitrag an den Gemeindeverband f. d Einheitsbewertung | 0.00
+  Beitrag Lutzverband | 0.00
+  Schulerhaltungsbeiträge Polytech. Lehrgang Thüringen | 0.00
+  Schulerhaltungsbeiträge anderer Gemeinden | 0.00
+  Beiträge an Umweltverband | 0.00
+  Beiträge an d. Gemeindeverband für Abfallw. u. Umweltschutz | 0.00
+  Schulerhaltungsbeiträge ASO Vandans | 0.00
+  Schulerhaltungsbeiträge Sonderschulen | 0.00
+  Schulerhaltungsbeiträge an andere Gden Betriebskosten | 0.00
+  Schulerhaltungsbeiträge an and. Gemeinden / SPZ | 0.00
+  Beiträge an den Umweltverband für Abfallwirtschaft und Umweltschutz | 0.00
+  Ersätze an Gemeinden Ganztageskindergarten | 0.00
+  Personalkostenersatz an Gemeinde Au | 0.00
+  Beiträge an Gemeindeverband Finanzverwaltung | 0.00
+  Schulerhaltungsbeiträge - Schulverband (Polytechnikum) | 0.00
+  Kostenersatz Kinderbetreuung an andere Gemeinden | 0.00
+  Schulerhalerbeiträge an andere Gemeinde | 0.00
+  Sonstige Schulerhalterbeiträge an andere Gemeinden | 0.00

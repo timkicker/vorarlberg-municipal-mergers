@@ -1,0 +1,14 @@
+Sitting fees of plenary council sessions no longer paid, per partition (sitting_fees.py)
+
+fee per session: frastanz_compensation_ordinance_2024.pdf 35.00, bludenz_salary_ordinance_2025.pdf 35.19 EUR
+Frastanz plenary sessions per year: 2021 6, 2022 5, 2023 8, 2024 7
+sessions per year assumed: 4 (minimum under § 40 (1) GG) to 8 (most in Frastanz 2021-2024)
+
+Partition | seats | seats less than today | fees no longer paid, thousand EUR per year
+Threshold 2000 | 1350 | 501 | 70 to 141
+Threshold 3000 | 1215 | 636 | 89 to 179
+Threshold 3500 | 1131 | 720 | 101 to 203
+Threshold 5000 | 861 | 990 | 139 to 279
+official planning region | 645 | 1206 | 169 to 340
+official region | 255 | 1596 | 223 to 449
+official district | 144 | 1707 | 239 to 481

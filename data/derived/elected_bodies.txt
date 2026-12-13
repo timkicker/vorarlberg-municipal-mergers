@@ -1,23 +1,39 @@
 Elected bodies (sub-section 000) in Vorarlberg, closing accounts 2024, net (elected_bodies.py)
-municipalities with file and population: 88 of 96; 000 net below zero: 0
+municipalities with accounts and population: 96 of 96 (8 from their own closing accounts); 000 net at or below zero: 0
 
 1. euros per inhabitant by size class: municipalities | median per inhabitant | total per inhabitant | median per municipality
-  0-1000 | 30 | 167.4 | 166.9 | 95,224
-  1001-2000 | 16 | 87.8 | 86.2 | 123,441
-  2001-5000 | 26 | 59.3 | 57.5 | 171,539
-  5001-10000 | 7 | 43.6 | 42.6 | 283,673
-  10001-more | 9 | 34.0 | 30.2 | 615,088
+  0-1000 | 32 | 165.4 | 164.5 | 95,224
+  1001-2000 | 18 | 90.9 | 89.6 | 127,647
+  2001-5000 | 28 | 60.2 | 57.8 | 171,539
+  5001-10000 | 8 | 43.9 | 43.6 | 293,260
+  10001-more | 10 | 33.7 | 30.0 | 563,049
 
-2. linear: a = 98,616 euros per municipality, b = 23.80 euros per inhabitant, R² 0.88
-   log-log (only 000 > 0, n 88): elasticity e = 0.493
+2. curve: log cost on log inhabitants, bending at 1,000, 2,000, 5,000
+   slope per segment (per cent more cost per per cent more inhabitants): below 1,000 0.255, 1,000 to 2,000 0.459, 2,000 to 5,000 0.531, above 5,000 0.718
+   variant one straight line in logs: elasticity 0.495
+   smearing factor (mean over typical cost): 1.024
+   only the 88 with an offenerhaushalt.at file: slopes 0.243, 0.430, 0.563, 0.723, elasticity 0.493
 
-3. saving per partition, units of at least two municipalities
-partition | units | municipalities in them | inhabitants in them | linear m | log-log m | linear per inhabitant | log-log per inhabitant | observed sum before minus linear prediction after, only units with all files
-Threshold 2000 | 23 | 68 | 126,110 | 4.44 | 3.33 | 35.2 | 26.4 | 18 units: 3.05 m against linear after
-Threshold 3500 | 24 | 80 | 164,845 | 5.52 | 4.68 | 33.5 | 28.4 | 18 units: 3.83 m against linear after
-Threshold 5000 | 17 | 86 | 193,581 | 6.80 | 6.80 | 35.2 | 35.1 | 12 units: 3.75 m against linear after
-official planning region | 13 | 90 | 243,358 | 7.59 | 8.60 | 31.2 | 35.4 | 7 units: 4.00 m against linear after
-official region | 7 | 95 | 400,642 | 8.68 | 13.10 | 21.7 | 32.7 | 3 units: 2.45 m against linear after | models more than 30 % apart
-official district | 4 | 96 | 405,654 | 9.07 | 13.57 | 22.4 | 33.5 | 1 units: 0.08 m against linear after | models more than 30 % apart
+3. saving per partition, m euros per year, units of at least two municipalities; range = bootstrap 5th to 95th percentile, 2000 draws
+partition | units | municipalities in them | inhabitants in them | piecewise | range | per inhabitant | log-log | smearing | only the 88
+Threshold 2000 | 23 | 68 | 126,110 | 3.29 | 2.93 to 3.68 | 26.1 | 3.33 | 3.37 | 3.24
+Threshold 3000 | 25 | 77 | 151,769 | 3.89 | 3.39 to 4.40 | 25.6 | 4.15 | 3.98 | 3.80
+Threshold 3500 | 24 | 80 | 164,845 | 4.24 | 3.69 to 4.79 | 25.7 | 4.68 | 4.34 | 4.14
+Threshold 5000 | 17 | 86 | 193,581 | 5.56 | 4.98 to 6.15 | 28.7 | 6.79 | 5.70 | 5.44
+official planning region | 13 | 90 | 243,358 | 6.78 | 5.89 to 7.51 | 27.9 | 8.60 | 6.94 | 6.65
+official region | 7 | 95 | 400,642 | 10.87 | 9.12 to 11.97 | 27.1 | 13.12 | 11.13 | 10.73
+official district | 4 | 96 | 405,654 | 10.89 | 8.99 to 12.15 | 26.8 | 13.58 | 11.14 | 10.74
+largest unit 271,815 inhabitants, largest municipality in the data 50,995: units above that lie outside the data
+largest merged unit per partition: Threshold 2000 15,320, Threshold 3000 15,320, Threshold 3500 15,320, Threshold 5000 29,934, official planning region 40,238, official region 271,815, official district 136,926
 
-4. Styria against the Styrian controls: -26.0 euros per inhabitant (styria_control.txt)
+4. influence of single municipalities: curve fitted without each one in turn
+partition | saving m | municipality with the largest effect | change m | change
+Threshold 2000 | 3.29 | Hittisau | +0.14 | +4.3%
+Threshold 3000 | 3.89 | Hittisau | +0.22 | +5.8%
+Threshold 3500 | 4.24 | Hittisau | +0.25 | +5.9%
+Threshold 5000 | 5.56 | Hittisau | +0.22 | +4.0%
+official planning region | 6.78 | Dornbirn | -0.42 | -6.3%
+official region | 10.87 | Dornbirn | -0.83 | -7.7%
+official district | 10.89 | Dornbirn | -0.93 | -8.5%
+
+5. Styria, measured saving against the Styrian controls, weighted by inhabitants: 19.8 euros per inhabitant at prices of 2016 to 2019 (styria_control.txt part 5); in 2024 prices next to the curves in organs_styria.txt

@@ -2,12 +2,14 @@ Money balance per partition with E24, m EUR per year (balance_2024.py)
 Ranges: E24 lower to upper bound; state guidelines both ends
 
 Partition | Vorarlberg total | merged units | same with inflow | unchanged municipalities | Austria | municipalities of the other states | one-off m | years to break even, view of Austria | Vorarlberg / Austria
-Threshold 2000 | +3.7 to +6.2 | -3.9 to +3.8 | -3.8 to +3.9 | +2.3 to +7.5 | +3.3 to +5.8 | -0.4 | 3.5 to 14.5 | 0.6 to 4 | 1.1 to 1.1
-Threshold 3500 | +5.3 to +7.9 | -4.4 to +3.6 | -4.2 to +3.8 | +4.1 to +9.5 | +4.7 to +7.3 | -0.6 | 4.6 to 18.9 | 0.6 to 4 | 1.1 to 1.1
-Threshold 5000 | +12.9 to +15.1 | +6.4 to +10.7 | +9.1 to +13.4 | +1.7 to +3.8 | +6.8 to +9.0 | -6.1 | 5.4 to 22.2 | 0.6 to 3 | 1.9 to 1.7
-Planning regions | +28.4 to +32.2 | +21.5 to +25.9 | +33.4 to +37.8 | -5.6 to -5.0 | +7.6 to +11.4 | -20.8 | 6.8 to 27.9 | 0.6 to 4 | 3.7 to 2.8
-Regions | +70.8 to +79.2 | -5.3 to +3.7 | +56.2 to +65.2 | +13.9 to +14.5 | +8.7 to +17.1 | -62.1 | 11.2 to 46.0 | 0.7 to 5 | 8.2 to 4.6
-Districts | +85.9 to +94.3 | -6.1 to +2.3 | +70.7 to +79.1 | +15.2 | +9.1 to +17.5 | -76.8 | 11.4 to 46.5 | 0.7 to 5 | 9.5 to 5.4
+Threshold 2000 | +3.4 to +5.5 | -4.3 to +3.0 | -4.2 to +3.1 | +2.3 to +7.5 | +2.9 to +5.0 | -0.5 | 4.2 to 16.6 | 0.8 to 6 | 1.2 to 1.1
+Threshold 3000 | +3.9 to +6.5 | -6.0 to +2.4 | -5.9 to +2.5 | +3.9 to +9.7 | +3.4 to +6.0 | -0.5 | 5.1 to 20.0 | 0.8 to 6 | 1.1 to 1.1
+Threshold 3500 | +4.4 to +7.2 | -5.5 to +2.7 | -5.3 to +2.9 | +4.1 to +9.5 | +3.7 to +6.5 | -0.7 | 5.5 to 21.7 | 0.8 to 6 | 1.2 to 1.1
+Threshold 5000 | +11.9 to +15.1 | +4.4 to +9.7 | +7.1 to +12.4 | +1.9 to +4.0 | +5.0 to +8.2 | -6.9 | 6.5 to 25.5 | 0.8 to 5 | 2.4 to 1.8
+Planning regions | +29.8 to +34.0 | +19.2 to +24.0 | +31.1 to +35.9 | -5.1 to -4.5 | +5.9 to +10.1 | -23.9 | 8.1 to 32.0 | 0.8 to 5 | 5.1 to 3.4
+Regions | +80.3 to +87.2 | -4.9 to +2.6 | +56.7 to +64.2 | +13.9 to +14.5 | +9.1 to +16.0 | -71.2 | 13.4 to 52.7 | 0.8 to 6 | 8.8 to 5.4
+Districts | +97.1 to +104.4 | -6.2 to +1.1 | +70.6 to +77.9 | +15.2 | +9.0 to +16.3 | -88.1 | 13.5 to 53.3 | 0.8 to 6 | 10.8 to 6.4
 
+Inflow: gross, from the other states to Vorarlberg's municipal share; merged units and unchanged municipalities get the part by key (fag.txt).
 Austria: E24 only, the FAG inflow and the state grants are shifts between public budgets.
-one-off: 28 to 115 EUR per inhabitant of the merged units (extraordinary balance, net). Years: low costs / upper savings to high costs / lower savings.
+one-off: 33 to 132 EUR per inhabitant of the merged units (extraordinary balance, net), prices of 2024. Years: low costs / upper savings to high costs / lower savings.

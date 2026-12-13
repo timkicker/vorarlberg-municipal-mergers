@@ -1,5 +1,5 @@
 Infrastructure per head: municipal roads 612, water 850, sewage 851 (infrastructure.py)
-Source: offenerhaushalt RA 2024, population base_amount.fag_pop(2024), forecast pop2050.forecast()
+Source: offenerhaushalt RA 2024, population base_amount.fag_population(2024), forecast pop2050.forecast()
 municipalities with a file: 88 of 96
 
 1. Net per inhabitant by size class: class | municipalities | total median [P10, P90] | operating median [P10, P90]

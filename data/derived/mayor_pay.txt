@@ -1,9 +1,44 @@
 Range of mayors' pay per partition (mayor_pay.py)
-Source: ordinance LGBl.Nr. 54/2011 § 1(1) and (2), amounts as of 2011, without the overnight stay supplement
+Source: ordinance LGBl.Nr. 54/2011 § 1(1) and (2), amounts of 2011, without the overnight stay supplement
+Every amount changes each year by the same factor (§ 2), so the change in per cent holds for every year
 
 Partition | mayors | sum of floors per month | change | sum of ceilings (units up to 20,000) | units over 20,000
   Status quo | 96 | 222,616 | +0.0% | 640,018 | 4
   Threshold 2000 | 51 | 145,576 | -34.6% | 391,169 | 4
+  Threshold 3000 | 44 | 133,066 | -40.2% | 353,245 | 4
   Threshold 3500 | 40 | 125,106 | -43.8% | 329,383 | 4
   Threshold 5000 | 27 | 99,795 | -55.2% | 243,309 | 5
   official planning region | 19 | 75,361 | -66.1% | 107,806 | 9
+
+Yearly pay in euros of 2024: factor 10,830.21 / 8,522.20 = 1.2708, 14 payments, population 1.1.2024
+  ceilings of 2011 over their shares: 8,522.25, 8,522.18, 8,522.20, 8,522.22
+  above 20,000 inhabitants ceiling = 180% of the base amount (19,494.38 per month)
+
+Account 721 in sub-section 000, 88 municipalities with a file: 14.90 m; mayors' band for the same municipalities 3.65 to 11.52 m = 24% to 77% of the account
+
+Partition | mayors | band m per year | saving against status quo m | saving on elected bodies O m
+  Status quo | 96 | 4.00 to 12.60 | 0.00 to 0.00 | -
+  Threshold 2000 | 51 | 2.62 to 8.13 | 1.38 to 4.47 | 0.87 to 3.68
+  Threshold 3000 | 44 | 2.42 to 7.46 | 1.59 to 5.14 | 1.01 to 4.40
+  Threshold 3500 | 40 | 2.28 to 7.04 | 1.72 to 5.56 | 1.10 to 4.79
+  Threshold 5000 | 27 | 1.80 to 5.69 | 2.20 to 6.91 | 1.48 to 6.15
+  official planning region | 19 | 1.36 to 4.42 | 2.64 to 8.18 | 1.70 to 7.51
+  official region | 8 | 0.53 to 1.68 | 3.47 to 10.92 | 2.57 to 11.97
+  official district | 4 | 0.31 to 1.09 | 3.69 to 11.51 | 2.53 to 12.15
+
+Band only: no overnight stay supplement, no employer contributions, no deputy mayor or council.
+
+Check: account 721 lines in sub-section 000 whose text names only the mayor (some include travel costs)
+Municipality | inhabitants | booked | floor | ceiling | booked over ceiling
+  Au | 1,876 | 96,225 | 38,361 | 128,879 | -25.3%
+  Damüls | 352 | 89,650 | 29,415 | 90,974 | -1.5%
+  Eichenberg | 419 | 94,232 | 29,415 | 90,974 | +3.6%
+  Gaißau | 1,912 | 120,743 | 38,361 | 128,879 | -6.3%
+  Klaus | 3,055 | 122,214 | 43,516 | 128,879 | -5.2%
+  Krumbach | 1,120 | 94,379 | 35,025 | 128,879 | -26.8%
+  Mellau | 1,270 | 108,601 | 35,025 | 128,879 | -15.7%
+  Reuthe | 682 | 78,294 | 32,143 | 90,974 | -13.9%
+  Schoppernau | 943 | 60,555 | 32,143 | 90,974 | -33.4%
+  Sibratsgfäll | 466 | 59,774 | 29,415 | 90,974 | -34.3%
+  St. Gallenkirch | 2,222 | 122,214 | 40,786 | 128,879 | -5.2%
+  Sulzberg | 1,882 | 152,664 | 38,361 | 128,879 | +18.5%

@@ -1,5 +1,5 @@
 Front here with beeline distance (D km). The front of the paper with drive time is set by roads.py, column front in pareto_candidates.csv, see travel_time.txt.
-candidates 2105, on the front with beeline distance 233 (of these random 131)
+candidates 2106, on the front with beeline distance 234 (of these random 131)
 official divisions not contiguous, left out: ['region.str.fein']
 spending of the Vorarlberg municipalities 2016-2019, annual mean: 1,491.0 m EUR; 1 % = 14.91 m EUR
 largest E on the front with the cautious factor 0.16 (without 2014 it would be 0): 1.14 m EUR = 0.08% of spending
@@ -22,6 +22,7 @@ named variants: front beeline | k | E 0.57 | E 0.16 (m EUR) | F | D km | S | sma
   Threshold 500                          yes  84    0.77    0.21 0.002   0.04 0.026      511
   Threshold 1000                         yes  68    2.03    0.56 0.008   0.21 0.086    1,025
   Threshold 2000                         yes  51    3.24    0.89 0.024   0.54 0.178    2,184
+  Threshold 3000                         yes  44    3.57    0.99 0.034   0.73 0.227    3,035
   Threshold 3500                         yes  40    3.73    1.03 0.041   0.89 0.266    3,511
   Threshold 5000                         yes  27    4.12    1.14 0.094   1.84 0.374    5,958
   official district                      yes   4   -1.09   -0.30 0.559   6.78 0.823   62,563

@@ -3,10 +3,10 @@ settlement points without a matching place node (substitute point): 2 ['St. Anto
 distance settlement point to road node: median 23 m, max 1318 m
 outside the largest component, to all others substitute beeline x 1.5 at 40 km/h: ['Mittelberg'], pairs 95
 
-Spearman D (beeline) against T (drive time) over 2105 candidates: 0.990
-front old 233, front new 153, on both 137 (59% of the old)
+Spearman D (beeline) against T (drive time) over 2106 candidates: 0.990
+front by beeline 234, front by drive time 154, on both 138 (59% of the beeline front)
 
-named variants: D km | T min | front old | front new
+named variants: D km | T min | front by beeline | front by drive time
   Status quo                               0.00   0.00  yes  yes
   Intramax k=1                            15.31  16.07  yes  yes
   Intramax k=2                            14.98  15.15  yes  yes
@@ -24,6 +24,7 @@ named variants: D km | T min | front old | front new
   Threshold 500                            0.04   0.06  yes  yes
   Threshold 1000                           0.21   0.26  yes  yes
   Threshold 2000                           0.54   0.67  yes  yes
+  Threshold 3000                           0.73   0.83  yes  yes
   Threshold 3500                           0.89   0.99  yes  yes
   Threshold 5000                           1.83   2.27  yes  yes
   official district                        6.78   8.32  yes  yes

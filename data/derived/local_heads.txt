@@ -1,7 +1,22 @@
 Local heads per absorbed municipality (local_heads.py)
 
-rates per year: lower version (half the Feldkirch minimum rate) 8,491 EUR, Feldkirch minimum rate 16,982 EUR, Feldkirch maximum rate 22,820 EUR
+rates per year: none (no local head appointed) 0 EUR, Nenzing 6,287 EUR, Feldkirch formula, village of 1,000 13,035 EUR
 
 Partition | units with merger | absorbed municipalities | costs m per rate | savings on elected bodies O m | costs in % of O
-  Threshold 3500 | 24 | 56 | 0.48 / 0.95 / 1.28 | 2.29 to 5.52 | 9% to 56%
-  Threshold 5000 | 17 | 69 | 0.59 / 1.17 / 1.57 | 3.32 to 6.80 | 9% to 47%
+  Threshold 2000 | 23 | 45 | 0.00 / 0.28 / 0.59 | 0.87 to 3.68 | 0% to 67%
+  Threshold 3000 | 25 | 52 | 0.00 / 0.33 / 0.68 | 1.01 to 4.40 | 0% to 67%
+  Threshold 3500 | 24 | 56 | 0.00 / 0.35 / 0.73 | 1.10 to 4.79 | 0% to 66%
+  Threshold 5000 | 17 | 69 | 0.00 / 0.43 / 0.90 | 1.48 to 6.15 | 0% to 61%
+  official planning region | 13 | 77 | 0.00 / 0.48 / 1.00 | 1.70 to 7.51 | 0% to 59%
+  official region | 7 | 88 | 0.00 / 0.55 / 1.15 | 2.57 to 11.97 | 0% to 45%
+  official district | 4 | 92 | 0.00 / 0.58 / 1.20 | 2.53 to 12.15 | 0% to 47%
+
+Net saving: O low minus the dearest rate up to E24 upper with no local heads; payments MVAG 32 and 34 of all 96 municipalities 2024, state open data, 1,865.9 m
+Partition | net saving m | with the Nenzing rate, lower end m | in % of payments
+  Threshold 2000 | 0.28 to 5.03 | 0.59 | 0.02% to 0.27%
+  Threshold 3000 | 0.33 to 6.01 | 0.68 | 0.02% to 0.32%
+  Threshold 3500 | 0.37 to 6.52 | 0.75 | 0.02% to 0.35%
+  Threshold 5000 | 0.58 to 8.19 | 1.05 | 0.03% to 0.44%
+  official planning region | 0.70 to 10.12 | 1.22 | 0.04% to 0.54%
+  official region | 1.42 to 16.04 | 2.02 | 0.08% to 0.86%
+  official district | 1.33 to 16.31 | 1.95 | 0.07% to 0.87%

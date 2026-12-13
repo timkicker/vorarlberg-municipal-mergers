@@ -1,6 +1,6 @@
 [project]
 name = "vorarlberg-municipal-mergers"
-version = "0.1.0"
+version = "2.0.0"
 requires-python = ">=3.13"
 dependencies = [
     "networkx>=3.7",
@@ -17,3 +17,10 @@ dependencies = [
 dev = [
     "pytest>=9.2.0",
 ]
+
+[build-system]
+requires = ["uv_build>=0.12,<0.13"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "mergers"

@@ -1,0 +1,15 @@
+en;de;slope;low;high;clear;y
+Childcare;Kinderbetreuung;0.34;0.17;0.54;1;0
+Education, childcare, sport;Unterricht, Kinderbetreuung, Sport;0.11;0.06;0.17;1;1
+Art, culture and worship;Kunst, Kultur und Kultus;0.06;-0.02;0.14;0;2
+Social welfare and housing;Soziale Wohlfahrt und Wohnbau;0.04;-0.01;0.08;0;3
+Services without fees;Dienstleistungen ohne Gebühren;0.0;-0.28;0.29;0;4
+Health;Gesundheit;-0.01;-0.06;0.03;0;5
+Waste (gross);Müll (brutto);-0.04;-0.12;0.03;0;6
+Representation and administration;Vertretung und Verwaltung;-0.16;-0.23;-0.1;1;7
+Roads and transport;Straßen und Verkehr;-0.16;-0.25;-0.05;1;8
+Fee-funded services (gross);Dienstleistungen mit Gebühren (brutto);-0.18;-0.29;-0.09;1;9
+Public order and safety;Öffentliche Ordnung und Sicherheit;-0.19;-0.35;-0.07;1;10
+Sewage (gross);Abwasser (brutto);-0.2;-0.32;-0.09;1;11
+Water supply (gross);Wasserversorgung (brutto);-0.29;-0.44;-0.16;1;12
+Economic development;Wirtschaftsförderung;-0.48;-0.78;-0.23;1;13

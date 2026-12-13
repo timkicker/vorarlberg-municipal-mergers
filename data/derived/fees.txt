@@ -20,6 +20,14 @@ Partition | item | units | range high/low, median | population share +10 % or mo
   Threshold 2000 | Guest tax | 15 | 4.45 | 42% | 21% | 95.0
   Threshold 2000 | Payroll tax | 18 | 3.30 | 28% | 30% | 94.2
 
+  Threshold 3000 | Water | 14 | 1.51 | 19% | 12% | 12.6
+  Threshold 3000 | Sewage | 19 | 1.53 | 19% | 10% | 20.5
+  Threshold 3000 | Waste | 19 | 1.36 | 20% | 20% | 10.2
+  Threshold 3000 | Property tax B | 19 | 1.33 | 25% | 12% | 13.8
+  Threshold 3000 | Dog tax | 18 | 1.55 | 22% | 15% | 0.4
+  Threshold 3000 | Guest tax | 15 | 4.45 | 47% | 24% | 89.9
+  Threshold 3000 | Payroll tax | 19 | 3.22 | 29% | 33% | 94.4
+
   Threshold 3500 | Water | 14 | 1.51 | 20% | 11% | 11.7
   Threshold 3500 | Sewage | 18 | 1.53 | 22% | 12% | 24.1
   Threshold 3500 | Waste | 18 | 1.46 | 27% | 23% | 11.0

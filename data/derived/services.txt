@@ -20,6 +20,7 @@ OSM objects in Vorarlberg: 1249, official childcare: 686
 
 3. per partition: share of inhabitants outside the seat whose municipality has a town hall, primary school and fire brigade today (schools official)
   Threshold 2000: inhabitants outside the seat 37,874, of these with all three 97%
+  Threshold 3000: inhabitants outside the seat 53,326, of these with all three 98%
   Threshold 3500: inhabitants outside the seat 62,417, of these with all three 98%
   Threshold 5000: inhabitants outside the seat 100,213, of these with all three 99%
   official planning region: inhabitants outside the seat 153,026, of these with all three 95%

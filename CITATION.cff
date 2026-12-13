@@ -8,8 +8,8 @@ authors:
     orcid: "https://orcid.org/0009-0009-4026-8646"
 license: MIT
 repository-code: "https://github.com/timkicker/vorarlberg-municipal-mergers"
-version: "1.0"
-date-released: "2026-11-22"
+version: "2.0"
+date-released: "2026-12-14"
 preferred-citation:
   type: report
   title: "Municipal mergers in Vorarlberg: What the evidence says for and against"
@@ -20,4 +20,4 @@ preferred-citation:
   year: 2026
   publisher:
     name: Zenodo
-  doi: "10.5281/zenodo.24444247"
+  doi: "10.5281/zenodo.25168147"

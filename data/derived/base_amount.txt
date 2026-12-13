@@ -24,9 +24,10 @@ At A = 1,045: below need 34 of 71, residual item of these municipalities 4.89 m 
 
 Claw-back through the residual item per partition, only units of at least two municipalities with all data
 Partition | units with data / all | FAG gain of these units | loss at A_max | share | loss at 0.9 A_max | share
-Threshold 2000 | 15 / 23 | -0.50 | -0.04 | n. a. | 0.16 | n. a.
-Threshold 3500 | 15 / 24 | +0.77 | 1.35 | 176% | 0.91 | 119%
-Threshold 5000 | 11 / 17 | +4.13 | 3.42 | 83% | 1.39 | 34%
-official planning region | 6 / 13 | +25.03 | 8.57 | 34% | 3.96 | 16%
-official region | 1 / 7 | +0.49 | 0.37 | 75% | 0.37 | 75%
+Threshold 2000 | 15 / 23 | -0.49 | -0.03 | n. a. | 0.16 | n. a.
+Threshold 3000 | 16 / 25 | -0.60 | -0.12 | n. a. | 0.26 | n. a.
+Threshold 3500 | 15 / 24 | +0.76 | 1.34 | 176% | 0.91 | 120%
+Threshold 5000 | 11 / 17 | +4.15 | 3.44 | 83% | 1.41 | 34%
+official planning region | 6 / 13 | +24.70 | 8.61 | 35% | 3.97 | 16%
+official region | 1 / 7 | +0.58 | 0.43 | 75% | 0.43 | 75%
 official district | 0 / 4 | +0.00 | 0.00 | n. a. | 0.00 | n. a.

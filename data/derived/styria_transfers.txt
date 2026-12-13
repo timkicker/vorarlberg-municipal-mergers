@@ -53,3 +53,7 @@ section 94 total (940 to 947)
     2017:    78.4 /    58.2
     2018:    69.2 /    66.5
     2019:    49.4 /    55.8
+
+State grants (940) after 2016-19, Styrian control, weighted by inhabitants 2014, wild bootstrap over political districts:
+  -6.3  95 % [-17.5, +4.5], districts 12
+  population share of the merged units 2014 s = 0.606; with a wholly fixed pot the merged units themselves lose -2.5 EUR per inhabitant

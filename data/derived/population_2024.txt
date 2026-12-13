@@ -1,0 +1,7 @@
+Threshold partitions against the population of 1.1.2024 (population_2024.py)
+
+Partition | units | units below the threshold in 2024 | members of merged units that reach it alone in 2024 (2016-2019 / 2024)
+Threshold 2000 | 51 | 0 | Hittisau 1,958 / 2,108, Röthis 1,901 / 2,229
+Threshold 3000 | 44 | 0 | none
+Threshold 3500 | 40 | 0 | Ludesch 3,424 / 3,727
+Threshold 5000 | 27 | 0 | Mittelberg 4,794 / 5,108

@@ -1,0 +1,97 @@
+gkz,municipality,inhabitants,net_spending_000,fitted_piecewise,source
+80403,Dünserberg,152,55102.43,64295.58,offenerhaushalt.at
+80239,Warth,175,110912.98,66648.78,offenerhaushalt.at
+80234,Schröcken,216,58751.50,70325.52,offenerhaushalt.at
+80125,Stallehr,287,57846.22,75613.65,offenerhaushalt.at
+80114,Lorüns,302,71750.49,76602.77,offenerhaushalt.at
+80209,Damüls,337,117407.94,78775.90,offenerhaushalt.at
+80102,Blons,355,65176.87,79828.58,offenerhaushalt.at
+80121,St. Gerold,382,70299.92,81335.42,offenerhaushalt.at
+80415,Röns,384,69533.10,81443.84,offenerhaushalt.at
+80212,Eichenberg,414,106846.82,83021.84,offenerhaushalt.at
+80402,Düns,428,104099.23,83729.20,offenerhaushalt.at
+80422,Viktorsberg,437,66953.33,84174.88,offenerhaushalt.at
+80237,Sibratsgfäll,454,63758.29,84998.40,offenerhaushalt.at
+80109,Fontanella,477,110492.60,86076.77,offenerhaushalt.at
+80232,Schnepfau,483,60344.39,86351.70,offenerhaushalt.at
+80229,Möggers,555,94522.73,89467.54,offenerhaushalt.at
+80107,Bürserberg,572,121891.72,90158.81,offenerhaushalt.at
+80208,Buch,600,58034.18,91264.72,closing accounts of the municipality
+80124,Sonntag,635,95924.45,92594.31,offenerhaushalt.at
+80421,Übersaxen,637,82146.58,92668.62,offenerhaushalt.at
+80112,Klösterle,672,121678.92,93941.77,offenerhaushalt.at
+80230,Reuthe,683,112394.60,94331.69,offenerhaushalt.at
+80411,Laterns,706,92153.23,95132.10,offenerhaushalt.at
+80119,St. Anton im Montafon,712,118427.44,95337.70,closing accounts of the municipality
+80127,Thüringerberg,725,111159.51,95778.78,offenerhaushalt.at
+80406,Fraxern,726,106396.90,95812.46,offenerhaushalt.at
+80105,Brand,778,103818.76,97518.31,offenerhaushalt.at
+80419,Schnifis,796,83829.98,98088.99,offenerhaushalt.at
+80205,Bildstein,821,103149.62,98865.86,offenerhaushalt.at
+80123,Silbertal,862,115039.91,100102.62,offenerhaushalt.at
+80118,Raggal,899,100147.91,101181.65,offenerhaushalt.at
+80233,Schoppernau,948,87204.55,102560.85,offenerhaushalt.at
+80111,Innerbraz,1009,92946.77,104396.28,offenerhaushalt.at
+80210,Doren,1059,88611.60,106741.12,offenerhaushalt.at
+80231,Riefensberg,1078,72476.96,107616.42,offenerhaushalt.at
+80221,Krumbach,1094,128812.56,108347.07,offenerhaushalt.at
+80206,Bizau,1117,120399.28,109387.33,offenerhaushalt.at
+80223,Langenegg,1149,117647.66,110815.56,offenerhaushalt.at
+80227,Mellau,1256,126481.77,115441.05,offenerhaushalt.at
+80219,Hohenweiler,1419,92786.04,122095.01,offenerhaushalt.at
+80222,Langen bei Bregenz,1507,135056.49,125515.94,offenerhaushalt.at
+80110,Gaschurn,1571,153252.72,127936.52,offenerhaushalt.at
+80225,Lingenau,1586,91569.36,128496.09,offenerhaushalt.at
+80113,Lech,1594,212802.39,128793.36,closing accounts of the municipality
+80108,Dalaas,1604,151065.14,129163.81,closing accounts of the municipality
+80203,Au,1821,119998.17,136914.31,offenerhaushalt.at
+80238,Sulzberg,1830,197318.19,137224.67,offenerhaushalt.at
+80236,Schwarzenberg,1843,158544.99,137671.51,offenerhaushalt.at
+80220,Kennelbach,1849,142597.49,137877.17,offenerhaushalt.at
+80214,Gaißau,1914,152911.36,140082.42,offenerhaushalt.at
+80204,Bezau,2030,199690.81,144072.54,offenerhaushalt.at
+80216,Hittisau,2082,48438.15,146019.26,offenerhaushalt.at
+80128,Tschagguns,2174,130151.66,149408.38,offenerhaushalt.at
+80120,St. Gallenkirch,2201,152635.37,150390.17,offenerhaushalt.at
+80416,Röthis,2201,170020.99,150390.17,offenerhaushalt.at
+80126,Thüringen,2295,138765.34,153764.93,closing accounts of the municipality
+80423,Weiler,2311,163844.12,154332.85,offenerhaushalt.at
+80101,Bartholomäberg,2381,171857.88,156796.07,offenerhaushalt.at
+80413,Meiningen,2420,157056.41,158153.71,offenerhaushalt.at
+80418,Schlins,2555,166567.68,162775.68,offenerhaushalt.at
+80104,Bludesch,2607,174823.67,164525.30,offenerhaushalt.at
+80420,Sulz,2630,189027.52,165293.94,offenerhaushalt.at
+80202,Andelsbuch,2674,164324.49,166755.65,offenerhaushalt.at
+80129,Vandans,2749,145972.41,169221.41,offenerhaushalt.at
+80417,Satteins,2758,162060.43,169515.17,offenerhaushalt.at
+80409,Klaus,3088,157601.85,179992.34,offenerhaushalt.at
+80201,Alberschwende,3238,180418.76,184580.15,offenerhaushalt.at
+80407,Göfis,3315,171219.54,186896.46,offenerhaushalt.at
+80424,Zwischenwasser,3390,189181.56,189128.45,offenerhaushalt.at
+80106,Bürs,3419,212947.02,189985.27,closing accounts of the municipality
+80115,Ludesch,3635,191713.56,196262.71,offenerhaushalt.at
+80211,Egg,3680,163942.80,197548.26,offenerhaushalt.at
+80235,Schwarzach,3908,224739.14,203951.32,offenerhaushalt.at
+80213,Fußach,3948,268515.88,205056.40,offenerhaushalt.at
+80122,Schruns,4022,261693.19,207087.03,offenerhaushalt.at
+80412,Mäder,4191,195278.45,211659.82,offenerhaushalt.at
+80410,Koblach,4834,191019.16,228313.87,offenerhaushalt.at
+80117,Nüziders,4966,209629.56,231601.22,offenerhaushalt.at
+80228,Mittelberg,5012,259125.38,232841.53,offenerhaushalt.at
+80116,Nenzing,6419,283672.63,278088.22,offenerhaushalt.at
+80226,Lochau,6560,282163.08,282458.87,offenerhaushalt.at
+80218,Hörbranz,6648,213741.06,285173.20,offenerhaushalt.at
+80405,Frastanz,6673,304770.09,285942.46,offenerhaushalt.at
+80401,Altach,6939,302847.61,294077.82,offenerhaushalt.at
+80217,Höchst,8291,336588.45,334155.20,offenerhaushalt.at
+80240,Wolfurt,8813,430377.51,349123.88,closing accounts of the municipality
+80224,Lauterach,10432,505757.59,394046.20,offenerhaushalt.at
+80408,Götzis,12026,317209.63,436383.33,closing accounts of the municipality
+80414,Rankweil,12097,403988.30,438230.86,offenerhaushalt.at
+80215,Hard,13815,421410.28,482053.70,offenerhaushalt.at
+80103,Bludenz,15033,511009.15,512190.49,offenerhaushalt.at
+80302,Hohenems,17193,615088.31,563998.75,offenerhaushalt.at
+80303,Lustenau,23826,823087.29,712815.02,offenerhaushalt.at
+80207,Bregenz,29587,1131606.31,832677.90,offenerhaushalt.at
+80404,Feldkirch,35683,958539.78,952510.97,offenerhaushalt.at
+80301,Dornbirn,50995,928218.75,1230728.08,offenerhaushalt.at

@@ -1,5 +1,5 @@
 Investment per inhabitant and year by size, 2020-2024 (investment.py)
-Source: offenerhaushalt RA FHH 2020-2024, MVAG 34 (investment payments), 33 (investment receipts); population base_amount.fag_pop
+Source: offenerhaushalt RA FHH 2020-2024, MVAG 34 (investment payments), 33 (investment receipts); population base_amount.fag_population
 municipalities with all five years: 49 of 96; files per year: 2020 70, 2021 72, 2022 74, 2023 88, 2024 88
 
 Class (population 2024) | municipalities | payments 34 median [P10, P90] | receipts 33 median | share 33/34 median

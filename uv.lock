@@ -792,8 +792,8 @@ wheels = [
 
 [[package]]
 name = "vorarlberg-municipal-mergers"
-version = "0.1.0"
-source = { virtual = "." }
+version = "2.0.0"
+source = { editable = "." }
 dependencies = [
     { name = "networkx" },
     { name = "numpy" },

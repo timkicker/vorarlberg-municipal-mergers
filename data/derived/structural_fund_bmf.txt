@@ -6,6 +6,7 @@ Partition | units | positive sum Vorarlberg | state share EUR | change EUR | cha
 (Status quo against paid out: 1,309,551 against 1,309,551)
 Status quo | 96 | 503,357 | 1,309,551 | +0 | +0%
 Threshold 2000 | 51 | 276,009 | 721,631 | -587,920 | -45%
+Threshold 3000 | 44 | 157,229 | 412,144 | -897,407 | -69%
 Threshold 3500 | 40 | 92,451 | 242,685 | -1,066,867 | -81%
 Threshold 5000 | 27 | 4,821 | 12,680 | -1,296,871 | -99%
 Planning regions | 19 | 0 | 0 | -1,309,551 | -100%

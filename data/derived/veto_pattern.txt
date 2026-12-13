@@ -4,6 +4,7 @@ large: at least 2,230 inhabitants, share of the unit under 50%
 
 partition | units with merger | of which with such a member | share | such members | their inhabitants | members under 2.230 | largest
   Threshold 2000 | 23 | 0 | 0% | 0 | 0 | 54 | 
+  Threshold 3000 | 25 | 4 | 16% | 8 | 21,773 | 55 | Ludesch 3,727 (43%), Vandans 2,815 (45%), Satteins 2,775 (36%)
   Threshold 3500 | 24 | 6 | 25% | 11 | 30,457 | 55 | Ludesch 3,727 (43%), Göfis 3,317 (33%), Klaus 3,055 (47%)
   Threshold 5000 | 17 | 14 | 82% | 23 | 75,900 | 55 | Mittelberg 5,108 (37%), Nüziders 4,999 (17%), Mäder 4,217 (38%)
   official planning region | 13 | 10 | 77% | 33 | 166,782 | 55 | Hard 13,787 (34%), Götzis 12,231 (43%), Rankweil 12,172 (39%)

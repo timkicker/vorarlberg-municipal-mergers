@@ -23,6 +23,7 @@ Year | loans | loans, leasing and guarantees
 Shift of the burden in a merger, as of 2024, m EUR and share of all debt
 Partition | loans shifted | share | with leasing and guarantees | share | largest givers (m)
 Threshold 2000 | 84.9 | 7% | 88.9 | 6% | Lech 29.3, Brand 6.7, Warth 5.6
+Threshold 3000 | 98.7 | 8% | 107.7 | 7% | Lech 29.3, Brand 6.7, Warth 5.6
 Threshold 3500 | 104.6 | 8% | 113.5 | 7% | Lech 29.3, Brand 6.7, Warth 6.0
 Threshold 5000 | 133.7 | 10% | 149.5 | 9% | Lech 42.9, Tschagguns 6.7, Wolfurt 6.5
 official planning region | 141.5 | 11% | 159.1 | 10% | Lech 29.3, Tschagguns 8.2, Altach 8.1
@@ -32,6 +33,7 @@ official district | 242.8 | 19% | 264.0 | 16% | Bregenz 48.4, Lech 43.8, Lustena
 Net assets (MVAG 12) 2024: total 3,222 m EUR, missing: none
 Partition | net assets shifted m | share | largest givers (m)
 Threshold 2000 | 197.1 | 6% | Lech 48.8, Bürserberg 26.8, Hörbranz 12.7
+Threshold 3000 | 214.6 | 7% | Lech 48.8, Bürserberg 26.8, Hörbranz 12.7
 Threshold 3500 | 236.6 | 7% | Lech 48.8, Bürserberg 26.8, Göfis 16.4
 Threshold 5000 | 322.5 | 10% | Lech 72.5, Bürserberg 27.5, Fußach 17.4
 official planning region | 389.9 | 12% | Lech 48.8, Wolfurt 32.2, Bürserberg 29.0
@@ -44,3 +46,20 @@ Lech | 31,537 | 60,580
 Brand | 12,358 | 26,283
 Warth | 38,022 | 26,767
 Tschagguns | 7,136 | 1,175
+
+Spread inside the units with a merger, 2024: highest minus lowest member, EUR per inhabitant
+Partition | measure | units | median gap | largest gap (highest and lowest member) | units with a gap above the state mean per inhabitant
+Threshold 2000 | loans | 23 | 2,850 | 36,637 (Warth / Schoppernau) | 11 (mean 3,198)
+Threshold 2000 | net assets | 23 | 7,956 | 56,897 (Bürserberg / Bürs) | 12 (mean 7,943)
+Threshold 3000 | loans | 25 | 3,251 | 36,637 (Warth / Schoppernau) | 13 (mean 3,198)
+Threshold 3000 | net assets | 25 | 7,147 | 56,897 (Bürserberg / Bürs) | 12 (mean 7,943)
+Threshold 3500 | loans | 24 | 3,082 | 37,673 (Warth / Schnepfau) | 12 (mean 3,198)
+Threshold 3500 | net assets | 24 | 7,673 | 56,897 (Bürserberg / Bürs) | 12 (mean 7,943)
+Threshold 5000 | loans | 17 | 5,174 | 37,673 (Warth / Schnepfau) | 10 (mean 3,198)
+Threshold 5000 | net assets | 17 | 9,635 | 56,897 (Bürserberg / Bürs) | 10 (mean 7,943)
+official planning region | loans | 13 | 5,831 | 37,673 (Warth / Schnepfau) | 10 (mean 3,198)
+official planning region | net assets | 13 | 9,758 | 56,897 (Bürserberg / Bürs) | 9 (mean 7,943)
+official region | loans | 7 | 10,853 | 37,673 (Warth / Schnepfau) | 7 (mean 3,198)
+official region | net assets | 7 | 31,400 | 59,226 (Bürserberg / Frastanz) | 7 (mean 7,943)
+official district | loans | 4 | 19,808 | 37,673 (Warth / Schnepfau) | 3 (mean 3,198)
+official district | net assets | 4 | 27,828 | 62,658 (Bürserberg / St. Gerold) | 3 (mean 7,943)

@@ -3,7 +3,6 @@
 import csv
 import json
 import pathlib
-import sys
 
 import networkx as nx
 import numpy as np
@@ -130,12 +129,11 @@ def test_styria_elections_all_mapped():
 
 
 def test_capped_rule_without_cap_is_threshold_rule():
-    sys.path.insert(0, str(ROOT / "src" / "gf"))
-    import pareto
-    import ratio
-    import regions
+    from mergers import pareto
+    from mergers import ratio
+    from mergers import regions
 
-    rows, t, adj = regions.load()
+    rows, t, adj = regions.load_commuter_matrix()
     adm = {r["gkz"]: r for r in csv.DictReader(need("administration_2016_2019.csv").open(encoding="utf-8"))}
     pop = np.array([float(adm[r["gkz"]]["population"]) for r in rows])
     assert pareto.threshold_rule(t, adj, pop, 3500) == ratio.capped_rule(t, adj, pop, 3500, None)[0]
@@ -146,8 +144,7 @@ def test_capped_rule_without_cap_is_threshold_rule():
 
 
 def test_forecast_complete():
-    sys.path.insert(0, str(ROOT / "src" / "gf"))
-    import pop2050
+    from mergers import pop2050
 
     f = pop2050.forecast()
     assert len({g for g, _ in f}) == 96
@@ -165,17 +162,16 @@ def test_travel_time_matrix():
 
 
 def test_voluntary_rule():
-    sys.path.insert(0, str(ROOT / "src" / "gf"))
-    import pareto
-    import regions
-    import voluntary
+    from mergers import pareto
+    from mergers import regions
+    from mergers import voluntary
 
-    rows, t, adj = regions.load()
+    rows, t, adj = regions.load_commuter_matrix()
     adm = {r["gkz"]: r for r in csv.DictReader(need("administration_2016_2019.csv").open(encoding="utf-8"))}
     pop = np.array([float(adm[r["gkz"]]["population"]) for r in rows])
-    assert voluntary.rule(t, adj, pop, 2000, None)[0] == pareto.threshold_rule(t, adj, pop, 2000)
+    assert voluntary.voluntary_threshold_rule(t, adj, pop, 2000, None)[0] == pareto.threshold_rule(t, adj, pop, 2000)
     T = np.zeros((96, 96))
-    lab, _ = voluntary.rule(t, adj, pop, 2000, lambda m: voluntary.acceptable(m, pop, T, 0.2, 15))
+    lab, _ = voluntary.voluntary_threshold_rule(t, adj, pop, 2000, lambda m: voluntary.acceptable(m, pop, T, 0.2, 15))
     for u in set(lab):
         m = [i for i, l in enumerate(lab) if l == u]
         assert (pop[m] / pop[m].sum()).min() >= 0.2
@@ -193,3 +189,63 @@ def test_typed_transfer_estimates_match_their_source():
         value = float(re.search(pattern, need(source).read_text()).group(1))
         typed = float(re.search(re.escape(name) + r": estimated ([+-]?\d+\.\d)", control).group(1))
         assert typed == value, (source, typed, value)
+
+
+def test_typed_styrian_effects_match_their_source():
+    """pareto.py and robustness.py type Styrian log effects, so check they still agree; savings_2024.py reads the weighted office effect."""
+    import re
+
+    from mergers import pareto, robustness, savings_2024
+
+    styria = need("styria.txt").read_text()
+    control = need("styria_control.txt").read_text()
+    prediction = float(re.search(r"Cost curve prediction for the treated units: log (-\d\.\d+)", styria).group(1))
+    effects = [float(x) for x in re.findall(r"Effect log (-\d\.\d+)", styria)]
+    assert -prediction == robustness.CURVE_PREDICTION
+    assert robustness.STYRIAN_EFFECT == -effects[0]
+    assert pareto.SCALE_MAIN == -effects[0] / -prediction
+    assert -0.040 in effects and pareto.SCALE_LOW == 0.040 / -prediction
+    weighted_office = control.split("6. Core administration net without 000")[1]
+    office = float(re.search(r"Styrian control: log (-\d\.\d+)", weighted_office).group(1))
+    assert abs(savings_2024.V_SHARE - (1 - np.exp(office))) < 1e-12
+
+
+def test_saving_ranges_agree_across_outputs():
+    """The net saving per partition is put together in three scripts, so its ends must agree."""
+
+    def rows(name, start):
+        lines = need(name).read_text().splitlines()
+        i = next(k for k, line in enumerate(lines) if line.startswith(start))
+        out = {}
+        for line in lines[i + 1:]:
+            cells = [cell.strip() for cell in line.split("|")]
+            if len(cells) < 3:
+                break
+            out[cells[0]] = cells
+        return out
+
+    upper = {cut: float(cells[5].split(" to ")[1]) for cut, cells in rows("savings_2024.txt", "Partition | units").items()}
+    low = {cut: float(cells[2]) for cut, cells in rows("savings_2024_low.txt", "Partition | O m").items()}
+    net = rows("local_heads.txt", "Partition | net saving m")
+    dearest = {cut: float(cells[3].split(" / ")[-1]) for cut, cells in rows("local_heads.txt", "Partition | units with merger").items()}
+    limit = rows("styria_size_limit.txt", "Partition | factor")
+    assert set(net) == set(upper) == set(low) == set(limit) and len(net) == 7
+    for cut, cells in net.items():
+        net_low, net_high = (float(x) for x in cells[1].split(" to "))
+        assert net_high == upper[cut], cut
+        assert abs(net_low - max(low[cut] - dearest[cut], 0)) < 0.011, cut
+        assert float(limit[cut][1].split(" / ")[1]) == net_low, cut
+
+
+def test_sitting_fees_follow_seats():
+    """Seats fewer than today in sitting_fees.txt are today's seats minus the partition's seats in council_seats.txt."""
+    seats = {}
+    for line in need("council_seats.txt").read_text().splitlines():
+        cells = [cell.strip() for cell in line.split("|")]
+        if len(cells) > 3 and cells[2].isdigit():
+            seats[cells[0]] = int(cells[2])
+    today = seats.pop("Status quo")
+    rows = [line.split(" | ") for line in need("sitting_fees.txt").read_text().splitlines() if line.count(" | ") == 3 and not line.startswith("Partition")]
+    assert {row[0] for row in rows} == set(seats)
+    for name, number, fewer, _ in rows:
+        assert int(number) == seats[name] and int(fewer) == today - seats[name], name

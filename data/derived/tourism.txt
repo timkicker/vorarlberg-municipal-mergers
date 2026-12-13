@@ -21,16 +21,16 @@ Tourism, second homes and altitude (tourism.py)
   log(1 + overnight stays per inhabitant), 2016-19: correlation +0.28, slope +0.057 [+0.010, +0.106], mean 2.45, maximum 6.86
   further residences per main residence, 2016-19: correlation +0.50, slope +0.837 [+0.750, +1.792], mean 0.12, maximum 2.07
 
-3./4. Elected bodies 2024, n 88; covariates overnight stays 2023 per inhabitant, further residences 2024 per main residence
+3./4. Elected bodies 2024, n 96; covariates overnight stays 2023 per inhabitant, further residences 2024 per main residence
   municipalities without residence data: []
-  linear with covariates: a 97,579, b 23.79 per inhabitant, overnight stays per inhabitant -30, further residences per main residence +24,533
-  log-log with covariates: elasticity 0.527, overnight stays per inhabitant +0.0004, further residences per main residence +0.245
-  top quarter of overnight stays: from 48.6 per inhabitant, 22 municipalities left out
-  Savings m | Threshold 2000 | Threshold 3500 | Threshold 5000 | official planning region | official region | official district
-  linear, main model | 4.44 | 5.52 | 6.80 | 7.59 | 8.68 | 9.07
-  log-log, main model | 3.33 | 4.68 | 6.80 | 8.60 | 13.10 | 13.57
-  linear with covariates | 4.47 | 5.56 | 6.85 | 7.63 | 8.72 | 9.13
-  log-log with covariates | 3.28 | 4.55 | 6.67 | 8.32 | 12.86 | 13.41
-  linear without the top quarter of overnight stays | 4.49 | 5.58 | 6.88 | 7.68 | 8.77 | 9.17
-  log-log without the top quarter of overnight stays | 2.98 | 4.22 | 6.22 | 7.97 | 12.56 | 12.95
+  piecewise with covariates: overnight stays per inhabitant +0.0004, further residences per main residence +0.148
+  log-log with covariates: elasticity 0.527, overnight stays per inhabitant +0.0006, further residences per main residence +0.082
+  top quarter of overnight stays: from 48.6 per inhabitant, 24 municipalities left out
+  Savings m | Threshold 2000 | Threshold 3000 | Threshold 3500 | Threshold 5000 | official planning region | official region | official district
+  piecewise, main model | 3.29 | 3.89 | 4.24 | 5.56 | 6.78 | 10.87 | 10.89
+  log-log, main model | 3.33 | 4.15 | 4.68 | 6.79 | 8.60 | 13.12 | 13.58
+  piecewise with covariates | 3.23 | 3.78 | 4.12 | 5.48 | 6.66 | 10.77 | 10.86
+  log-log with covariates | 3.21 | 3.98 | 4.48 | 6.58 | 8.25 | 12.77 | 13.30
+  piecewise without the top quarter of overnight stays | 3.02 | 3.54 | 3.87 | 5.15 | 6.36 | 10.42 | 10.43
+  log-log without the top quarter of overnight stays | 2.96 | 3.72 | 4.21 | 6.20 | 7.94 | 12.52 | 12.91
   (municipalities without residence data enter the prediction of the covariate runs with 0 further residences)

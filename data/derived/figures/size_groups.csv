@@ -1,0 +1,17 @@
+line,slope,lower,upper,holm_p,n_positive
+0 representation and administration,-0.1612,-0.2285,-0.1000,0.0000,96
+1 public order and safety,-0.1919,-0.3462,-0.0682,0.0090,92
+"2 education, childcare, sport, science",0.1147,0.0603,0.1662,0.0000,96
+"3 art, culture and worship",0.0632,-0.0193,0.1415,0.7140,95
+4 social welfare and housing,0.0363,-0.0111,0.0823,0.7140,96
+5 health,-0.0127,-0.0646,0.0339,1.0000,96
+"6 roads, water ways and transport",-0.1600,-0.2529,-0.0548,0.0160,95
+7 economic development,-0.4835,-0.7762,-0.2321,0.0000,95
+8 services without fee-funded ones,0.0006,-0.2790,0.2908,1.0000,81
+85 fee-funded services [gross],-0.1802,-0.2886,-0.0860,0.0000,96
+compulsory schools (21),-0.0673,-0.1198,-0.0126,0.0770,96
+childcare (24),0.3426,0.1680,0.5437,0.0000,93
+building yard (617) [gross],0.1504,-0.1301,0.4460,1.0000,87
+water supply (850) [gross],-0.2878,-0.4392,-0.1577,0.0000,89
+sewage (851) [gross],-0.2013,-0.3161,-0.0928,0.0000,96
+waste (852) [gross],-0.0428,-0.1250,0.0327,1.0000,96

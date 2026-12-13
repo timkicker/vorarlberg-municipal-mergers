@@ -20,10 +20,30 @@ Consistency check: core administration net with 000 (backtest)
   dropped 99 units (49 merged)
   log -0.128 [-0.178, -0.080] (-12.0%, -16.3% to -7.6%), n 180, dropped 0
 
-3. Fixed pot: population share of the merged units in the panel 2014 s = 0.606
+3. Fixed pot, unweighted estimates (the weighted ones are in styria_transfers.txt): population share of the merged units in the panel 2014 s = 0.606
   state grants 2016-19: estimated -10.0, with a fully fixed pot the loss of the merged units themselves -3.9 EUR per inhabitant
   section 94 2020-24: estimated -35.8, with a fully fixed pot the loss of the merged units themselves -14.1 EUR per inhabitant
 
 4. Subsection 000 net in 2013 and 2014, all units of each group, m EUR (pay law of 2014)
   merged: 24.4 to 34.4 (+41%), rise +17.9 EUR per inhabitant of 2014
   unchanged: 12.7 to 18.0 (+42%), rise +14.8 EUR per inhabitant of 2014
+
+5. Subsection 000 net, weighted by inhabitants 2014, wild bootstrap over political districts
+  with 2014
+    Styrian control: -19.8 EUR per inhabitant [-23.7, -15.9], n 279, dropped 0, districts 12
+    Styrian control: log -0.413 [-0.487, -0.337] (-33.8%, -38.6% to -28.6%), n 279, dropped 0, districts 12
+    Combined control group, year x size tercile: -9.1 EUR per inhabitant [-11.5, -6.7], n 1956, dropped 0, districts 79
+    Combined control group, year x size tercile: log -0.172 [-0.227, -0.117] (-15.8%, -20.3% to -11.0%), n 1954, dropped 2, districts 79
+    factor 0.457 = 9.1 / 19.8 EUR per inhabitant
+  without 2014
+    Styrian control: -19.1 EUR per inhabitant [-23.0, -15.3], n 279, dropped 0, districts 12
+    Styrian control: log -0.412 [-0.486, -0.338] (-33.8%, -38.5% to -28.7%), n 279, dropped 0, districts 12
+    Combined control group, year x size tercile: -5.7 EUR per inhabitant [-7.8, -3.6], n 1956, dropped 0, districts 79
+    Combined control group, year x size tercile: log -0.112 [-0.162, -0.062] (-10.6%, -15.0% to -6.0%), n 1954, dropped 2, districts 79
+    factor 0.297 = 5.7 / 19.1 EUR per inhabitant
+  factor of the lower variant (the smaller of the two): 0.297
+
+6. Core administration net without 000, per inhabitant, weighted by inhabitants 2014, wild bootstrap over political districts
+  Styrian control: log -0.0322 [-0.0637, -0.0018] (-3.2%, -6.2% to -0.2%), n 275, dropped 4, districts 12
+  Combined control group, year x size tercile: log +0.0030 [-0.0369, +0.0415] (+0.3%, -3.6% to +4.2%), n 1919, dropped 37, districts 79
+  Styrian control without 2014: log -0.0174 [-0.0509, +0.0199] (-1.7%, -5.0% to +2.0%), n 275, dropped 4, districts 12

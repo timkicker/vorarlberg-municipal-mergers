@@ -1,0 +1,13 @@
+Drive times against the accessibility analysis 2024 of the Austrian Conference on Spatial Planning (drive_time_check.py)
+Mean drive time to the nearest supra-regional centre, minutes, weighted by population on 1.1.2024
+
+Catchment | municipalities | inhabitants | speeds of roads.py | speeds 20 % lower | plus parking | both | analysis 2024
+Dornbirn | 26 | 145,932 | 7.6 | 9.4 | 12.6 | 14.4 | 17.6
+Bregenz | 16 | 90,932 | 5.7 | 7.1 | 10.7 | 12.1 | 13.8
+Feldkirch | 22 | 101,512 | 5.2 | 6.5 | 10.2 | 11.5 | 14.6
+Bludenz | 32 | 71,597 | 12.8 | 16.1 | 17.8 | 21.1 | 27.2
+Vorarlberg | 96 | 409,973 | 7.5 | 9.4 | 12.5 | 14.4 | 16.7 (without centres abroad)
+Vorarlberg without the four centres | 92 | 276,931 | 11.1 | 13.9 | 16.1 | 18.9 | -
+
+Catchments here: nearest centre by drive time inside Vorarlberg. In the analysis a catchment can reach
+across the state border and the state figure of table 8 includes centres abroad, so the state line uses table 6.

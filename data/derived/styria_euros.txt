@@ -1,6 +1,11 @@
 Measured Styrian saving in core administration in m euros (styria_euros.py)
-Units 275, merged 123; net core administration costs of the merged units, mean 2016-2019: 122.1 m euros a year
+Units 275, merged 123 with 557,903 inhabitants in 2014; net core administration costs of the merged units, mean 2016-2019: 122.1 m euros a year
 
-Run | b | saving m euros a year [from the bounds of the 95 % interval] | share of 40 m
-  cleaned main run | -0.149 | 19.7 [14.2, 25.1] | 49%
-  combined control group | -0.047 | 5.9 [2.3, 9.5] | 15%
+Federal merger premium: 371 former municipalities in the merged units, 248 ceased, x 200,000 = 49.6 m euros, 89 EUR per inhabitant
+
+Run | b | saving m euros a year [from the bounds of the 95 % interval] | EUR per inhabitant | share of 40 m
+A sum over all inhabitants needs the weighted runs; the unweighted ones count every unit once.
+  cleaned main run | -0.149 | 19.7 [14.2, 25.1] | 35.2 | 49%
+  combined control group | -0.047 | 5.9 [2.3, 9.5] | 10.6 | 15%
+  cleaned main run, weighted by population | -0.120 | 15.6 [11.1, 20.5] | 27.9 | 39%
+  combined control group, weighted by population | -0.040 | 5.0 [1.8, 8.2] | 9.0 | 13%

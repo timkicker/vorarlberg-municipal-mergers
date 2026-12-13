@@ -4,6 +4,7 @@ cooperations 27, members per cooperation median 5, range 2 to 12
 
 Partition | units | cooperations entirely inside one unit | share
   Threshold 2000 | 51 | 3 | 11%
+  Threshold 3000 | 44 | 4 | 15%
   Threshold 3500 | 40 | 5 | 19%
   Threshold 5000 | 27 | 6 | 22%
   official planning region | 19 | 8 | 30%

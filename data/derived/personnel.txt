@@ -23,7 +23,7 @@ municipalities in the state OGD: 96
   all              |  96 |      746 |
   change 2020 to 2024 per inhabitant, classes by 2024: under 1,000 +39.5%, 1,000 to 2,000 +39.9%, 2,000 to 3,500 +40.8%, 3,500 to 7,500 +41.9%, 7,500 to 15,000 +43.0%, over 15,000 +41.5%
 
-4. consistency of offenerhaushalt 2024: 88 files, deviation of accounts 5xx from MVAG 3211+3212 above 1 EUR: 9
+3. consistency of offenerhaushalt 2024: 88 files, deviation of accounts 5xx from MVAG 3211+3212 above 1 EUR: 9
   80103 Bludenz file 17,634,418.18 state 17,615,950.80
   80203 Au file 1,301,493.62 state 1,300,683.42
   80204 Bezau file 1,319,607.23 state 1,316,591.67
@@ -44,7 +44,7 @@ municipalities in the state OGD: 96
   over 15,000      |   6 |    1,175 |    1,100
   all              |  88 |    1,042 |
 
-3. personnel cost (accounts 5xx) per budget group per inhabitant 2024, municipalities with a file
+4. personnel cost (accounts 5xx) per budget group per inhabitant 2024, municipalities with a file
  group 0
   class | municipalities | total per inhabitant | median per inhabitant
   under 1,000      |  30 |      283 |      258

@@ -1,9 +1,25 @@
-Cross-section of the elected bodies (Vorarlberg 2024) against the Styrian backtest (organs_styria_check.py)
-Fits as elected_bodies.py: linear a = 98,616 euros, b = 23.80 euros per inhabitant; log-log e = 0.493 (n 88)
+Size curves of the elected bodies against the saving measured in Styria (organs_styria_check.py)
+Curves as elected_bodies.py: piecewise log-log (knots 1,000, 2,000, 5,000) and one straight line in logs
+  Vorarlberg 2024: n 96, elasticity 0.495
+  Styria 2014: n 539, elasticity 0.475
 Merged Styrian units 123, predecessors 371, population 2014 557,903
+Prices of 2024 with the consumer price index: from 2014 times 1.352, from the mean of 2016 to 2019 times 1.289
 
-Form | predicted saving m euros | per inhabitant
-  linear | 24.46 | 43.8
-  log-log | 18.33 | 32.9
-  measured (styria_control.txt, Styrian control) | | 26.0
-Reading: outside but not far
+Curve or measurement | saving per inhabitant, euros of 2024 | share of the cost of the predecessors
+  Vorarlberg 2024, piecewise | 32.2 | 40.0%
+  Vorarlberg 2024, log-log | 32.8 | 39.6%
+  Styria 2014, piecewise | 29.0 | 34.8%
+  Styria 2014, log-log | 33.2 | 40.9%
+  measured against the Styrian controls, weighted, with 2014 | 25.5 | 33.8%
+  measured against the Styrian controls, weighted, without 2014 | 24.6 | 33.8%
+  measured against the combined control group, weighted, with 2014 | 11.7 | 15.8%
+  measured against the combined control group, weighted, without 2014 | 7.3 | 10.6%
+
+Vorarlberg 2024 piecewise curve over measurement | in euros | as a share
+  against the Styrian controls, with 2014 | 1.26 | 1.18
+  against the Styrian controls, without 2014 | 1.31 | 1.18
+  against the combined control group, with 2014 | 2.74 | 2.53
+  against the combined control group, without 2014 | 4.38 | 3.77
+
+The measured share is the weighted effect on the log of 000 per inhabitant; the predicted share is
+the predicted saving over the predicted cost of the predecessors apart.

@@ -11,6 +11,7 @@ municipalities with a file: 88 of 96, without a file: ['80106', '80108', '80113'
 2. Harmonisation per partition, units of at least two municipalities, all with a file; threshold 20 EUR per inhabitant
 Partition | units | population share burden rises | population share burden falls | mean size of the change EUR per inhabitant
   Threshold 2000 | 18 | 21% | 14% | 53.8
+  Threshold 3000 | 19 | 20% | 14% | 48.3
   Threshold 3500 | 18 | 17% | 13% | 45.2
   Threshold 5000 | 12 | 17% | 14% | 77.0
   official planning region | 7 | 12% | 10% | 42.0
@@ -19,6 +20,7 @@ Partition | units | population share burden rises | population share burden fall
 
 3. Largest rise per partition: municipality, net EUR per inhabitant today and after sharing by head, member with the largest net amount in EUR, per inhabitant
   Threshold 2000 | Au 373 to 733 | Au 373
+  Threshold 3000 | Au 373 to 733 | Au 373
   Threshold 3500 | Schnepfau 75 to 417 | Au 373
   Threshold 5000 | Schnepfau 75 to 681 | Mittelberg 1139
   official planning region | Schnepfau 75 to 489 | Damüls 2347

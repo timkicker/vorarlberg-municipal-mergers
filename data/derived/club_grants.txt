@@ -21,3 +21,8 @@ total for the state (only municipalities with data): narrow 37.59 m, wide 54.84 
   Partition | units with merger | computed | without data | extra costs m | largest units (m)
   Threshold 3500 | 24 | 18 | 6 | 3.30 | Düns 0.51, Au 0.46, Eichenberg 0.46
   Threshold 5000 | 17 | 12 | 5 | 3.62 | Au 0.83, Doren 0.62, Gaschurn 0.54
+
+4. Slope of log grants per inhabitant on log inhabitants (only grants above zero), bootstrap 5th to 95th percentile, 2000 draws; rank correlation over all municipalities with data
+  Sense | municipalities above zero | at zero | slope | range | Spearman
+  narrow | 87 | 1 | +0.190 | +0.073 to +0.321 | +0.216
+  wide | 88 | 0 | -0.094 | -0.221 to +0.020 | -0.188

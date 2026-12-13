@@ -1,0 +1,14 @@
+Curve of the elected bodies by year, prices of 2024 (organ_years.py)
+saving per partition in m euros per year, population and units of 2024
+
+Year | municipalities | slopes below 1,000 / 1,000-2,000 / 2,000-5,000 / above 5,000 | Threshold 2000 | Threshold 3000 | Threshold 3500 | Threshold 5000 | official planning region | official region | official district
+2020 | 70 | 0.170 / 0.625 / 0.425 / 0.752 | 3.58 | 4.27 | 4.66 | 5.93 | 7.05 | 11.00 | 10.97
+2021 | 72 | 0.221 / 0.593 / 0.387 / 0.844 | 3.58 | 4.24 | 4.57 | 5.48 | 6.23 | 9.25 | 9.11
+2022 | 74 | 0.249 / 0.448 / 0.449 / 0.829 | 3.39 | 3.95 | 4.25 | 5.13 | 5.90 | 8.91 | 8.78
+2023 | 88 | 0.157 / 0.577 / 0.429 / 0.814 | 3.28 | 3.86 | 4.17 | 5.09 | 5.90 | 8.99 | 8.88
+2024 | 88 | 0.243 / 0.430 / 0.563 / 0.723 | 3.24 | 3.80 | 4.14 | 5.44 | 6.65 | 10.73 | 10.74
+2024, all 96 with own closing accounts | 96 | 0.255 / 0.459 / 0.531 / 0.718 | 3.29 | 3.89 | 4.24 | 5.56 | 6.78 | 10.87 | 10.89
+mean 2022-2024 | 70 | 0.191 / 0.459 / 0.486 / 0.840 | 3.33 | 3.85 | 4.13 | 4.98 | 5.72 | 8.66 | 8.52
+
+bootstrap range 2024 (all 96, 5th to 95th percentile): Threshold 2000 2.93 to 3.68; Threshold 3000 3.39 to 4.40; Threshold 3500 3.69 to 4.79; Threshold 5000 4.98 to 6.15; official planning region 5.89 to 7.51; official region 9.12 to 11.97; official district 8.99 to 12.15
+outside the range: 2022, official region: 8.91 outside 9.12 to 11.97; 2022, official district: 8.78 outside 8.99 to 12.15; 2023, official region: 8.99 outside 9.12 to 11.97; 2023, official district: 8.88 outside 8.99 to 12.15; mean 2022-2024, official planning region: 5.72 outside 5.89 to 7.51; mean 2022-2024, official region: 8.66 outside 9.12 to 11.97; mean 2022-2024, official district: 8.52 outside 8.99 to 12.15

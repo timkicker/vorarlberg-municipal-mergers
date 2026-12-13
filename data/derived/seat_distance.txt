@@ -4,8 +4,18 @@ Mittelberg: substitute value beeline x 1.5 at 40 km/h (no road into the rest of 
 
 partition | municipalities without the seat | population | median min | weighted mean min | maximum | inhabitants of Vorarlberg over 15 min | over 30 min | three farthest
 Threshold 2000 | 45 | 37,874 | 6.6 | 7.2 | 22.0 | 0.5% | 0.0% | Lech 22.0, Warth 20.3, Damüls 17.2
+Threshold 3000 | 52 | 53,326 | 6.3 | 6.3 | 22.0 | 0.5% | 0.0% | Lech 22.0, Warth 20.3, Damüls 17.2
 Threshold 3500 | 56 | 62,417 | 6.4 | 6.5 | 32.1 | 0.6% | 0.0% | Warth 32.1, Schröcken 23.5, Lech 22.0
 Threshold 5000 | 69 | 100,213 | 6.8 | 9.1 | 46.9 | 4.1% | 2.2% | Mellau (substitute) 46.9, Reuthe (substitute) 45.9, Bezau (substitute) 45.6 | substitute values via Mittelberg: 9 municipalities, 8,818 inhabitants
 Planning regions | 77 | 153,026 | 7.1 | 6.3 | 32.1 | 1.9% | 0.0% | Warth 32.1, Schröcken 23.5, Lech 22.0
 Regions | 88 | 320,802 | 11.1 | 11.5 | 39.7 | 19.8% | 0.1% | Warth 39.7, Schröcken 31.0, Laterns 29.4
 Districts | 92 | 276,931 | 11.9 | 12.3 | 82.3 | 11.3% | 4.2% | Mittelberg (substitute) 82.3, Warth 61.4, Schröcken 52.8 | substitute values via Mittelberg: 1 municipalities, 5,108 inhabitants
+
+Slow variant: every drive time times 2
+Threshold 2000 | 45 | 37,874 | 13.2 | 14.4 | 44.0 | 3.1% | 0.5% | Lech 44.0, Warth 40.6, Damüls 34.4
+Threshold 3000 | 52 | 53,326 | 12.7 | 12.7 | 44.0 | 3.2% | 0.5% | Lech 44.0, Warth 40.6, Damüls 34.4
+Threshold 3500 | 56 | 62,417 | 12.9 | 12.9 | 64.2 | 4.2% | 0.6% | Warth 64.2, Schröcken 47.0, Lech 44.0
+Threshold 5000 | 69 | 100,213 | 13.6 | 18.2 | 93.8 | 7.1% | 4.1% | Mellau (substitute) 93.8, Reuthe (substitute) 91.8, Bezau (substitute) 91.2 | substitute values via Mittelberg: 9 municipalities, 8,818 inhabitants
+Planning regions | 77 | 153,026 | 14.2 | 12.5 | 64.2 | 10.1% | 1.9% | Warth 64.2, Schröcken 47.0, Lech 44.0
+Regions | 88 | 320,802 | 22.3 | 22.9 | 79.4 | 63.9% | 19.8% | Warth 79.4, Schröcken 62.0, Laterns 58.8
+Districts | 92 | 276,931 | 23.8 | 24.6 | 164.6 | 48.4% | 11.3% | Mittelberg (substitute) 164.6, Warth 122.8, Schröcken 105.6 | substitute values via Mittelberg: 1 municipalities, 5,108 inhabitants

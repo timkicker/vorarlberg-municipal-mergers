@@ -103,6 +103,8 @@ Merged units, EUR per inhabitant (sum over units / population), 2013 and 2014
   ordinary spending: 2083 -> 2225
   core administration revenue: 42 -> 65
   rise of core administration net in 2014: 28
+  rise of core administration net in 2014, prices of 2024, each year with the consumer price index: 33.4
+  rise of core administration net in 2014, raised as a whole by the consumer price index from 2014 to 2024: 38.0
 
 In EUR per inhabitant of the merged units, on the 2013 level: 2014 = level x (exp(b) - 1); 2014-16 minus 2017-19 = level x (exp(d) - 1) x 3
   core administration gross, Styrian control: 2014 34; 2014-16 minus 2017-19 100

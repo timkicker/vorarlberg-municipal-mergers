@@ -22,6 +22,7 @@ state 5 (n 111) against the rest without Styria: with 2014 +0.060, without 2014 
 state 6 (n 152) against the rest without Styria: with 2014 +0.101, without 2014 +0.121
 state 7 (n 253) against the rest without Styria: with 2014 +0.038, without 2014 +0.045
 state 8 (n 82) against the rest without Styria: with 2014 +0.062, without 2014 +0.070
+SD over the 7 other states, with 2014 0.058
 
 == State placebo, ordinary spending
 state 1: -0.048
@@ -38,7 +39,7 @@ SD over the 7 other states 0.033
 units 279 merged 122
   merged: eligible voters 2015 median 3,038
   unchanged: eligible voters 2015 median 1,522
-as turnout.py: (np.float64(-2.226432702560645), np.float64(-3.115151014655015), np.float64(-1.3316501188938143))
+same estimate as turnout.py, own bootstrap draws: -2.23 [-3.12, -1.33]
 year x size tercile by eligible voters 2015: -1.47 [-2.53, -0.47]; 2015 -0.03, extra 2020 -2.23, extra 2025 -2.12
 year x size tercile by eligible voters 2010 (sum of the predecessors): -1.44 [-2.55, -0.39]
 common support 1,200-5,000 eligible voters 2015 (n 189, merged 92): -1.38 [-2.42, -0.40]

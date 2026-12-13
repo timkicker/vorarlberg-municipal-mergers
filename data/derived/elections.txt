@@ -31,6 +31,7 @@ Model 2025, share of eligible voters without a contested election, predicted:
   Threshold 500                       84 units  14.4%
   Threshold 1000                      68 units  11.4%
   Threshold 2000                      51 units  5.8%
+  Threshold 3000                      44 units  3.6%
   Threshold 3500                      40 units  2.7%
   Threshold 5000                      27 units  0.7%
   official district                    4 units  0.0%

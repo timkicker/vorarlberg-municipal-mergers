@@ -1,5 +1,5 @@
 Payroll tax inside the merged units (payroll_tax.py)
-Source: BMF, sheet § 26 of the transfer 2026, municipal accounts 2024; population base_amount.fag_pop(2024)
+Source: BMF, sheet § 26 of the transfer 2026, municipal accounts 2024; population base_amount.fag_population(2024)
 payroll tax of all municipalities 208.8 m EUR
 
 Partition | units | payroll tax in them m | volume above the per capita share m | share | median highest/lowest per inhabitant | municipalities above the per capita share | their share of population
